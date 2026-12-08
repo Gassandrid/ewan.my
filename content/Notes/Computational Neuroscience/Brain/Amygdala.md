@@ -44,7 +44,7 @@ The amygdala is the [[Brain|brain]]'s threat-detection and emotional learning ce
 
 The "low road" ([[Thalamus|thalamus]]→amygdala direct) enables pre-conscious fear responses before full cortical processing completes; the "high road" (thalamus→cortex→amygdala) delivers the full perceptual representation.
 
-[![Pasted image 20250414101333.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/a2a820c514ceac5b98834813b49dd1fe5fa007612a719c1ce2e1c4a19c112015/Pasted%20image%2020250414101333.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/a2a820c514ceac5b98834813b49dd1fe5fa007612a719c1ce2e1c4a19c112015/Pasted%20image%2020250414101333.png)
+![Pasted image 20250414101333.png](Attachments/vault/a2a820c514ceac5b.webp)
 
 ## Structure
 

@@ -24,7 +24,7 @@ aliases:
   - Godel, Escher, Bach
   - GEB
 ---
-[![GebCover.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/5c2d9d64d58f2862ab5a4d3dc1f957518ed9722367217e8e2edc29975af0c629/GebCover.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/5c2d9d64d58f2862ab5a4d3dc1f957518ed9722367217e8e2edc29975af0c629/GebCover.png)
+![GebCover.png](Attachments/vault/5c2d9d64d58f2862.webp)
 
 > **Gödel, Escher, Bach**( often abbreviated as **GEB**), is a non fiction book written by American cognitive scientist [[Douglas Hofstadter]]. Through examples from the lives of the mathematician *Kurt Gödel*, the artist *[[M.C. Escher]]*, and the classical composer *Johann Sebastian Bach*, Hofstadter seeks to explore the nature of intelligence, symmetry, and mathematics.
 

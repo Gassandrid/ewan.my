@@ -28,7 +28,7 @@ We need to think about all the things that an intelligent agent _should_ be able
 
 Below is a picture of **Marylin Monroe**. Can you recognize her? This is an example of older computer vision systems failing to deduce the human face in the image. Modern [[Neural Networks|neural networks]] can easily recognize the face, thanks to advancements in [[Diffusion in machine learning]] through models like [[CLIP]], which learned to associate an image vector with a text vector.
 
-[![aiPatternRecognition.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/486cfac2ffda7e6647a32c24286c7a0bf900af12e264ec5881b513d8b574713e/aiPatternRecognition.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/486cfac2ffda7e6647a32c24286c7a0bf900af12e264ec5881b513d8b574713e/aiPatternRecognition.png)
+![aiPatternRecognition.png](Attachments/vault/486cfac2ffda7e66.webp)
 
 ---
 
@@ -41,7 +41,7 @@ The researchers working with Cog treated Cog like a baby, as like most newborn i
 
 In the example below, Cog didn't have any goal, it just moved things around. Would send signals to its motors, see some blobs of motion, and when it stopped sending signals it would suddenly see nothing.
 
-[![cogRobotMotion.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/e2293d8664056a0c45b459bce6e9694bd0c5d35d3d2c8976d8556e15823227d9/cogRobotMotion.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/e2293d8664056a0c45b459bce6e9694bd0c5d35d3d2c8976d8556e15823227d9/cogRobotMotion.png)
+![cogRobotMotion.png](Attachments/vault/e2293d8664056a0c.webp)
 
 Cog _learned_ to associate its motor commands with the visual feedback it received. For example, when it moved its arm to the left, it would see a blob of motion on the left side of its visual field. Over time, Cog learned to predict what it would see based on its motor commands.
 
@@ -57,7 +57,7 @@ An iconic and pivotal moment in AI history was when IBM's Deep Blue defeated wor
 
 This is an example of the cognitive ability of **Planning**, where Deep Blue would make complex plans based not only on its own planned moved, but also what it expected Kasparov to do in response(this is what Minimax does).
 
-[![KasparovVDeepBlue.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/8146206c2d123fec31f8e13eb51682dc8399e4772df3693e7ebac7f1aefe06a0/KasparovVDeepBlue.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/8146206c2d123fec31f8e13eb51682dc8399e4772df3693e7ebac7f1aefe06a0/KasparovVDeepBlue.png)
+![KasparovVDeepBlue.png](Attachments/vault/8146206c2d123fec.webp)
 
 Deep blue won its first game **February 1996**, and its first match **May, 1997**.
 
@@ -86,7 +86,7 @@ Not only was there a signal in the EEG data that predicted when the subject woul
 
 Subjects would have already made a decision for when they were ready, _they just didn't know it yet_. Quite unsettling!
 
-[![LibetFreeWillExperiment.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/27dfa50772df278a986bf33b0e610f69636293a73583f5d4ac55ad43fc68d0bc/LibetFreeWillExperiment.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/27dfa50772df278a986bf33b0e610f69636293a73583f5d4ac55ad43fc68d0bc/LibetFreeWillExperiment.png)
+![LibetFreeWillExperiment.png](Attachments/vault/27dfa50772df278a.webp)
 
 One possible solution could be that the "Central Coordination Factor" only gets synchronized with the motor action after the action has already been initiated unconsciously. The brain is a distributed system, but our "consciousness" might be a centralized narrative that gets updated after the fact.
 
@@ -106,7 +106,7 @@ The process is as follows:
 2. One behavior is always in control at any one time.
 3. When stimuli are not present, higher levels subsume control of the robot.
 
-[![subsumptionArchitecture.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/2e0d520117ccd43a48020ac9fc31b641bfac302e8f9bd8388b0e5f1b2d982fd8/subsumptionArchitecture.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/2e0d520117ccd43a48020ac9fc31b641bfac302e8f9bd8388b0e5f1b2d982fd8/subsumptionArchitecture.png)
+![subsumptionArchitecture.png](Attachments/vault/2e0d520117ccd43a.webp)
 
 Subsumption architecture has been used to build a variety of robots, including the famous **Roomba** vacuum cleaner. An unintuitive but simple approach to building intelligent systems.
 

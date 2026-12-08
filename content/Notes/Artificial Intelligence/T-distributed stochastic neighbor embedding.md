@@ -18,7 +18,7 @@ aliases:
 
 In Layman's terms, it does this by computing the nearest neighbors of each point in the high dimensional space, and attempting to fine tune a model in the low dimensional space that matches these distances, such that points that were close in high-dim space remain close in low-dim space. The main difference between this (SNE) and t-SNE is that t-SNE uses a heavy-tailed distribution (Student t-distribution) in the low-dimensional space to better handle the "crowding problem", where points tend to cluster too closely together. In addition, it makes the algorithm more efficient to compute(however, still extremely computationally expensive for large datasets).
 
-[![TsneWordEmbeddings.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/4281fe49fb2b7ed9822067432a484f677298259fb240d7995927166129c3005e/TsneWordEmbeddings.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/4281fe49fb2b7ed9822067432a484f677298259fb240d7995927166129c3005e/TsneWordEmbeddings.png)
+![TsneWordEmbeddings.png](Attachments/vault/4281fe49fb2b7ed9.webp)
 
 _T-SNE applied to a 19th century word embeddings dataset, showing how words with similar meanings cluster together._
 
@@ -89,7 +89,7 @@ How **T-SNE** works can be understood in two main steps:
 
 A key parameter in T-SNE is **perplexity**, which can be thought of as a smooth measure of the effective number of neighbors. It influences how the algorithm balances attention between local and global aspects of the data. Lower perplexity values focus more on local structures, while higher values capture broader patterns.
 
-[![TsnePerplexityValues.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/837682d09b06d92d2f5bbfeb43475ba45c99af675406f58699773bbcf7397135/TsnePerplexityValues.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/837682d09b06d92d2f5bbfeb43475ba45c99af675406f58699773bbcf7397135/TsnePerplexityValues.png)
+![TsnePerplexityValues.png](Attachments/vault/837682d09b06d92d.webp)
 
 _The different perplexity values 5-100 and how they change the depiction of the data._
 

@@ -32,4 +32,4 @@ Long post, so read it yourself, but here is the except underlying the figure bel
 
 > Satyam Anand, Guanming Zhang, and Stefano Martiniani study three paradigmatic systems: random organization (RO) and biased random organization (BRO) from soft matter physics, and stochastic [[Gradient Descent|gradient descent]] (SGD) from [[Machine Learning|machine learning]]. Each system has fundamentally different microscopic noise sources—random kick directions in RO, random kick magnitudes in BRO, and random particle selection in SGD—yet all undergo the same absorbing-to-active phase transition as particle density increases.
 
-[![PhysicsAIHyperuniformity.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/90cba33b02121237ae4fc1b90272f79b55d5998dc3a3b3a4fccc1cfde8fad298/PhysicsAIHyperuniformity.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/90cba33b02121237ae4fc1b90272f79b55d5998dc3a3b3a4fccc1cfde8fad298/PhysicsAIHyperuniformity.png)
+![PhysicsAIHyperuniformity.png](Attachments/vault/90cba33b02121237.webp)

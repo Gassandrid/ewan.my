@@ -25,4 +25,4 @@ Five main groups:
 4. Inferior longitudinal fasciculus: connects occipital to temporal pole  
 5. Cingulum: connects frontal and parietal lobes to para-[[Hippocampus|hippocampal]] gyrus and adjacent temporal gyri
 
-[![Screenshot 2026-09-09 at 3.49.08 PM.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/ad26b12a53b800f878db7b600a09cbb08ca8df0ebbf0704895006d80aa681a99/Screenshot%202026-09-09%20at%203.49.08%20PM.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/ad26b12a53b800f878db7b600a09cbb08ca8df0ebbf0704895006d80aa681a99/Screenshot%202026-09-09%20at%203.49.08%20PM.png)
+![Screenshot 2026-09-09 at 3.49.08 PM.png](Attachments/vault/ad26b12a53b800f8.webp)

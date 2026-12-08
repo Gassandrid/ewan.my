@@ -23,7 +23,7 @@ Many kinds of networks converge to attractors, the most common example being [[H
 
 ### Point Attractors
 
-[![pointAttractor.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/b03295656b8f4fd8549c2553c5679fd0cf067fc978fb97deb58f56b4ce007cf6/pointAttractor.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/b03295656b8f4fd8549c2553c5679fd0cf067fc978fb97deb58f56b4ce007cf6/pointAttractor.png)
+![pointAttractor.png](Attachments/vault/b03295656b8f4fd8.webp)
 
 Simplest case, tends towards a [[Attracting fixed point|Fixed Point]]. A classic example of a single dimension fixed point attractor is the equation:
 
@@ -58,7 +58,7 @@ $$
 
 this yields a line attractor looking like the following:
 
-[![lineAttractor.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/5f07396f7011075ec72730883bbe450a42bdfde3624dd651ea59f33a5f22c96f/lineAttractor.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/5f07396f7011075ec72730883bbe450a42bdfde3624dd651ea59f33a5f22c96f/lineAttractor.png)
+![lineAttractor.png](Attachments/vault/5f07396f7011075e.webp)
 
 First dimension means the system is stable on the line, second defines *shape* of the line, and third collapses higher dimensions proportionally to its own current value.
 
@@ -74,7 +74,7 @@ $$
 
 $x$ is again defined over the attractor space, usually of a much lower dimension than the number of nodes in the network.
 
-[![cyclicAttractor.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/0dd5645aee9488c522148fe40daf07e95c6b71af0ee02997bd0d6ee6e784a72b/cyclicAttractor.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/0dd5645aee9488c522148fe40daf07e95c6b71af0ee02997bd0d6ee6e784a72b/cyclicAttractor.png)
+![cyclicAttractor.png](Attachments/vault/0dd5645aee9488c5.webp)
 
 [[Forced Damped Pendulum]] is a chaotic [[Dynamical Systems Theory|dynamical system]], however under certain conditions it can act as a cyclic attractor(in this case would be known as a *limit cycle*).
 

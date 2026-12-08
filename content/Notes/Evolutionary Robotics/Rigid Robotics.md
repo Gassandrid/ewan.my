@@ -52,7 +52,7 @@ Edge labels:
 
 **Phenotypes:** Simulated robots.
 
-[![recursiveConstruction.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/b57880cfddf1adc6005ebd9644427d94bd369092decfb7cce3d91ed064168075/recursiveConstruction.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/b57880cfddf1adc6005ebd9644427d94bd369092decfb7cce3d91ed064168075/recursiveConstruction.png)
+![recursiveConstruction.png](Attachments/vault/b57880cfddf1adc6.webp)
 
 ### Brain Construction
 

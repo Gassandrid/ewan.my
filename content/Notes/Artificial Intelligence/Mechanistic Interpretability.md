@@ -32,7 +32,7 @@ What this looks like in practice looking at the probability distribution for a s
 
 When you have found a neuron of interest, you could try a few things to investigate, something like modifying the neuron value to see how it affects the output, or plotting a heatmap over the token sequence to see what parts of the input are activating the neuron.
 
-> [![anthropicGoldenGateNeuron.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/f457dfed73c7d9348c1f78b3c11b9077b390a37e89491193ba3c87c0a90085c5/anthropicGoldenGateNeuron.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/f457dfed73c7d9348c1f78b3c11b9077b390a37e89491193ba3c87c0a90085c5/anthropicGoldenGateNeuron.png)
+> ![anthropicGoldenGateNeuron.png](Attachments/vault/f457dfed73c7d934.webp)
 >
 >  
 > _Anthropic: A feature sensitive to mentions of the Golden Gate Bridge fires on a range of model inputs, from English mentions of the name of the bridge to discussions in Japanese, Chinese, Greek, Vietnamese, Russian, and an image. The orange color denotes the words or word-parts on which the feature is active._

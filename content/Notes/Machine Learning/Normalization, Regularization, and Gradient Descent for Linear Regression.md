@@ -29,7 +29,7 @@ Then given the gradient of our [[Loss Functions|Loss Function]], we are looking 
 
 We repeat until convergence $\theta_{j}^{new} \leftarrow \theta_{j}^{old} - \eta \frac{\partial}{\partial \theta_{j}} L(\theta)$. This is called [[Gradient Descent|Batch Gradient Descent]] since we are using the entire dataset to compute the gradient at each step.
 
-[![partialLossLandscape.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/4dd8583248cb946765cd5d5004918b61df504b27fb2d672b2a70477d8cc3520b/partialLossLandscape.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/4dd8583248cb946765cd5d5004918b61df504b27fb2d672b2a70477d8cc3520b/partialLossLandscape.png)
+![partialLossLandscape.png](Attachments/vault/4dd8583248cb9467.webp)
 
 ### Gradient Descent Variations
 
@@ -77,7 +77,7 @@ $$
 
 Regularization is a technique used to prevent overfitting in [[Machine Learning|machine learning]] models by adding a penalty term to the loss function. This penalty discourages the model from fitting the noise in the training data, leading to better generalization on unseen data.
 
-[![regularization.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/864626eda0cd9ca407b95743e458264b555329015c7ca11987a20f92a6eb769f/regularization.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/864626eda0cd9ca407b95743e458264b555329015c7ca11987a20f92a6eb769f/regularization.png)
+![regularization.png](Attachments/vault/864626eda0cd9ca4.webp)
 
 Noise is proprtional to model complexity. The more complex the model, the more it can fit noise.
 

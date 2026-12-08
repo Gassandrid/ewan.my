@@ -21,7 +21,7 @@ Another great example is this obsidian vault, as the property of clustering emer
 
 This leads to something called "information highways", where information can quickly spread across the network due to the presence of these long-range connections, while still benefiting from the local clustering for efficient communication within groups.
 
-[![smallworldGraph.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/f15e858e900c13cd7d1c4422ae7a94441e71e1a88418f04c2e815362aaf4f15b/smallworldGraph.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/f15e858e900c13cd7d1c4422ae7a94441e71e1a88418f04c2e815362aaf4f15b/smallworldGraph.png)
+![smallworldGraph.png](Attachments/vault/f15e858e900c13cd.webp)
 
 ---
 

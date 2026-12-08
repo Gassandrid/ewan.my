@@ -20,7 +20,7 @@ date: 2024-09-12
 updated: 2026-11-19T19:40:11-05:00
 ---
 
-[![LossFunctionMSE.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/46a9dbdf84e1aa06d532786ba2a7f6b41b89b2c4bec261c8e5dff9c8d7f805c3/LossFunctionMSE.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/46a9dbdf84e1aa06d532786ba2a7f6b41b89b2c4bec261c8e5dff9c8d7f805c3/LossFunctionMSE.png)
+![LossFunctionMSE.png](Attachments/vault/46a9dbdf84e1aa06.webp)
 
 - a **loss function** ( cost, objective ) is one scalar saying how wrong the model is, which [[Gradient Descent|gradient descent]] pushes down by moving every [[Parameter|parameter]] against $\partial L / \partial \theta$
 	- the loss *is* the definition of the task for a [[Neural Networks|neural network]]; most standard ones are a negative log likelihood under some noise model

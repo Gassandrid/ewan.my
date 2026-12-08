@@ -6,7 +6,7 @@ tags:
   - comp-neuro
 class: note
 ---
-[![Screenshot 2025-03-29 at 4.44.51 PM.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/b4cdb530ad32d6e22ee8c3a02a40ef34f2cf1754c77309be4cf1e2a219431224/Screenshot%202025-03-29%20at%204.44.51%20PM.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/b4cdb530ad32d6e22ee8c3a02a40ef34f2cf1754c77309be4cf1e2a219431224/Screenshot%202025-03-29%20at%204.44.51%20PM.png)
+![Screenshot 2025-03-29 at 4.44.51 PM.png](Attachments/vault/b4cdb530ad32d6e2.webp)
 
 A **voltage transient** is a brief, temporary changes in the electrical potential (voltage) of a [[Neuron|neuron]]'s membrane, often caused by synaptic activity or other stimuli
 

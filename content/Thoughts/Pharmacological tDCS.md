@@ -1,6 +1,6 @@
 ---
 date: 2026-06-01T14:24:49-07:00
-updated: 2026-09-15T13:21:51-04:00
+updated: 2026-11-20T22:12:15-05:00
 class:
   - note
 tags:
@@ -16,11 +16,19 @@ description:
 aliases:
 ---
 
-an idea which I thought of as a very silly thought, in that "what if we combine [[tDCS and the Steerable Manifold|tDCS]] and compounds like [[TAK-653]]/[[ACD-856]]/[[AF710B]] to make ultra [[Long Term Potentiation]]!" 
+an dumb uninformed idea which I thought of as a very silly thought, in that "what if we combine [[tDCS and the Steerable Manifold|tDCS]] and compounds like [[TAK-653]]/[[ACD-856]]/[[AF710B]] to make ultra [[Long Term Potentiation]]!" 
 
 turns out this is actually a subfield called pharmacological tDCS, where many papers [^1] have investigated this approach.
 
-"pharmacological tdcs" is actually quite synergistic: tdcs devlivers a weak, sub threshold direct current that purely nudges resting [[Membrane Potential]]s without forcing any neurons to fire. Long term effects are completely defined by the brains baseline neurochemical state. by introducing [[AMPA Receptor#AMPA Positive Allosteric Modulators (sirsadalot)|positive allosteric modulators, such as for ampa]], or even dual receptors agonists along this electric field, we can lower the threshold for snypantic modification, converting the transient, weak eletrical polarization into a robust process for enduring [[Long Term Potentiation]]
+"pharmacological tdcs" is actually quite synergistic, tdcs devlivers a weak, sub threshold direct current that purely nudges resting [[Membrane Potential]]s without forcing any neurons to fire. Long term effects are completely defined by the brains baseline neurochemical state. by introducing [[AMPA Receptor#AMPA Positive Allosteric Modulators (sirsadalot)|positive allosteric modulators, such as for ampa]], or even dual receptors agonists along this electric field, we can lower the threshold for snypantic modification, converting the transient, weak eletrical polarization into a robust process for enduring [[Long Term Potentiation]]
+
+- only really saw one case as being feasible here:
+	- [[TAK-653]] orally, wait for peak concentration
+	- [[tDCS and the Steerable Manifold|tDCS]] montage targetting [[Prefrontal Cortex]]
+		- Anode on F3
+		- Cathode on Fp2
+		- waveform params ~ $2mA$ on a 20 minute montage, 30 second ramp
+	- you better do something worthwhile during ts
 
 ## Planning a Session
 

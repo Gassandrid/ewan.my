@@ -18,7 +18,7 @@ updated: 2026-11-19T20:40:28-05:00
 
 This is particularly interesting, as the models are oftentimes still doing what we consider "overfitting" in traditional statistics(by memorising the noise in the training data), yet they still manage to generalize well to unseen data.
 
-[![doubDescent.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/51c49f5df955e1eb24bbd94fe0ebc2edd1db66506ef72dc50ea9204655199cf7/doubDescent.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/51c49f5df955e1eb24bbd94fe0ebc2edd1db66506ef72dc50ea9204655199cf7/doubDescent.png)
+![doubDescent.png](Attachments/vault/51c49f5df955e1eb.webp)
 
 **Why does Double Descent occur?**
 

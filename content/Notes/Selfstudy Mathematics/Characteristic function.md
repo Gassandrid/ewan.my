@@ -10,7 +10,7 @@ updated: 2025-09-22
 ---
 In Layman's terms, the characteristic function is just the [[Fourier Transform|Fourier transform]] of a [[Probability Distribution|probability distribution]]. It provides a way to uniquely describe the distribution of a [[Random Variables|random variable]].
 
-[![Pasted image 20250922132141.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/f0c54d6f2f7905c58bc9e46ef31da08f54c90607cd0bf0452def0b45f21d474b/Pasted%20image%2020250922132141.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/f0c54d6f2f7905c58bc9e46ef31da08f54c90607cd0bf0452def0b45f21d474b/Pasted%20image%2020250922132141.png)
+![Pasted image 20250922132141.png](Attachments/vault/f0c54d6f2f7905c5.webp)
 
 ---
 

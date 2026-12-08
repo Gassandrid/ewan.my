@@ -27,7 +27,7 @@ The **Free Energy Principle** is a mathematical principle borrowed from _[[infor
 
 The "free energy" quantity can be though of as an **[[Isomorphism]]** to the idea of "[[Entropy in Information|Entropy]]" as a quantity in Information Theory, in combination with approaches from [[Bayesian Inference]].
 
-[![FreeEnergyDiagram.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/2edea48253f3947e105616397dbbcc3d867d6f224231d5ca253121a007845127/FreeEnergyDiagram.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/2edea48253f3947e105616397dbbcc3d867d6f224231d5ca253121a007845127/FreeEnergyDiagram.png)
+![FreeEnergyDiagram.png](Attachments/vault/2edea48253f3947e.webp)
 
 ---
 

@@ -16,7 +16,7 @@ date: 2024-09-12
 updated: 2026-11-20T01:57:22-05:00
 ---
 
-[![Pasted image 20240808134117.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/24e10589a6d8d3f12c4f1447bd77e43aad1da019590df24b937f37ac377f4a7d/Pasted%20image%2020240808134117.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/24e10589a6d8d3f12c4f1447bd77e43aad1da019590df24b937f37ac377f4a7d/Pasted%20image%2020240808134117.png)
+![Pasted image 20240808134117.png](Attachments/vault/24e10589a6d8d3f1.webp)
 
 - the unit of a [[Neural Networks|neural network]]: weight the inputs, add a bias, squash
 

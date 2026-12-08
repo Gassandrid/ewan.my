@@ -28,7 +28,7 @@ $$
 	- 95% of the area sits within $\mu \pm 1.96\sigma$, the $z$ behind a 95% confidence interval
 	- read as a CI the center is $\hat{p}$ and the dashed lines are $\hat{p} \pm E$
 
-[![Pasted image 20241015090052.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/3f7c3db968720fcbe40eba10a77afe25f256ac2b1fb8ee814d00ea0d0c8e16dd/Pasted%20image%2020241015090052.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/3f7c3db968720fcbe40eba10a77afe25f256ac2b1fb8ee814d00ea0d0c8e16dd/Pasted%20image%2020241015090052.png)
+![Pasted image 20241015090052.png](Attachments/vault/3f7c3db968720fcb.webp)
 ```python-r
 import numpy as np
 import matplotlib.pyplot as plt

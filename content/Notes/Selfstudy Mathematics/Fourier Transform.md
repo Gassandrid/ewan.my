@@ -29,7 +29,7 @@ Where:
 
 This is the case for an infinite continuous signal. In practice, we often deal with discrete signals sampled at specific intervals, this can still be done in the continuous domain, but more commonly we use the [[Discrete Fourier Transform]] (DFT) for sampled signals.
 
-[![TransformFourierSignals.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/b750dbf6707565c42134216d8fbceaf0d678e33b0d7f4bc8ab23b164db6c17fe/TransformFourierSignals.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/b750dbf6707565c42134216d8fbceaf0d678e33b0d7f4bc8ab23b164db6c17fe/TransformFourierSignals.png)
+![TransformFourierSignals.png](Attachments/vault/b750dbf6707565c4.webp)
 
 ---
 

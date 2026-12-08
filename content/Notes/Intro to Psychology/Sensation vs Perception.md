@@ -47,7 +47,7 @@ _You have conceptualized your world based on your experiences, and you use that 
 **Top Down** is when perception is dictated by what you already know.
 **Bottom Up** is when perception is dictated by what you are currently sensing.
 
-[![Pasted image 20250916115900.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/6d83ddd8fc70325fa5234d0f437bea735d0d34c0ebefaebc442c58d6a8dcb9d1/Pasted%20image%2020250916115900.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/6d83ddd8fc70325fa5234d0f437bea735d0d34c0ebefaebc442c58d6a8dcb9d1/Pasted%20image%2020250916115900.png)
+![Pasted image 20250916115900.png](Attachments/vault/6d83ddd8fc70325f.webp)
 
 ---
 

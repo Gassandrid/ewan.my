@@ -27,7 +27,7 @@ $$
 - $y_i$ is the actual value for the $i^{th}$ data point
 - $yhat_i$ is the predicted value for the $i^{th}$ data point
 
-[![MSError.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/89c3f9ade19dfeb924950018d8bade5ce16b79c0fc67a1c845a7df4f3e38242a/MSError.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/89c3f9ade19dfeb924950018d8bade5ce16b79c0fc67a1c845a7df4f3e38242a/MSError.png)
+![MSError.png](Attachments/vault/89c3f9ade19dfeb9.webp)
 
 ---
 

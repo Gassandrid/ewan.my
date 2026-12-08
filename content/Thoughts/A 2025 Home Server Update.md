@@ -24,15 +24,15 @@ The [[3d Printing|3d printed]] solution looks a lot more appealing to me right n
 
 DeskPi T1:
 
-[![Pasted image 20250419150315.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/c613ca47e6e8d98d3b7797ef3fad64db6b436eaf6dbf2d074fcd944e2497e542/Pasted%20image%2020250419150315.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/c613ca47e6e8d98d3b7797ef3fad64db6b436eaf6dbf2d074fcd944e2497e542/Pasted%20image%2020250419150315.png)
+![Pasted image 20250419150315.png](Attachments/vault/c613ca47e6e8d98d.webp)
 
 Some 3d printed samples:
 
-[![Screenshot 2025-02-04 at 9.57.36 AM.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/2a0ba11f72290d30696e6d28e77a7ca09eb14812d688d395e2d0460e0b6e1b25/Screenshot%202025-02-04%20at%209.57.36%20AM.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/2a0ba11f72290d30696e6d28e77a7ca09eb14812d688d395e2d0460e0b6e1b25/Screenshot%202025-02-04%20at%209.57.36%20AM.png)
+![Screenshot 2025-02-04 at 9.57.36 AM.png](Attachments/vault/2a0ba11f72290d30.webp)
 
 *from [[A new idea - 3d printed 10" rack]]*
 
-[![Pasted image 20250419150912.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/825de6a9415e89da0211eca290f4dc4f03d659dbdc09029508634195881eb54e/Pasted%20image%2020250419150912.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/825de6a9415e89da0211eca290f4dc4f03d659dbdc09029508634195881eb54e/Pasted%20image%2020250419150912.png)
+![Pasted image 20250419150912.png](Attachments/vault/825de6a9415e89da.webp)
 
 from a [reddit post](https://www.reddit.com/r/homelab/comments/1jzx5gq/what_do_you_guys_think_of_my_minilab_saturn_vu/)
 

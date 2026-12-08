@@ -20,6 +20,6 @@ $$
 S(x) = \frac{1}{1 + e^{-x}}
 $$
 
-[![sigFunction.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/974acfa2f3b8823fd772ca4f7f8be1296fc58ae5793072672b884235eec859d2/sigFunction.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/974acfa2f3b8823fd772ca4f7f8be1296fc58ae5793072672b884235eec859d2/sigFunction.png)
+![sigFunction.png](Attachments/vault/974acfa2f3b8823f.webp)
 
 Also usefull for anything involving probabilities, since it maps any input to a value between 0 and 1. Not exactly like [[Softmax]], but similar idea.

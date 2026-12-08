@@ -34,6 +34,6 @@ updated: 2026-11-19T19:40:11-05:00
 - **[[Softmax]]** $\text{softmax}(z)_i = \frac{e^{z_i}}{\sum_j e^{z_j}}$
 	- not elementwise like the others: turns a whole vector of logits into a distribution that sums to 1
 	- output layer for multiclass, paired with [[Cross Entropy|cross entropy]] loss; also the core of [[Self Attention]]
-	[![Pasted image 20240830111119.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/11f7aef0bcc536151db8e154adfe5c7345c1799412f26beaae36ed6d30603517/Pasted%20image%2020240830111119.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/11f7aef0bcc536151db8e154adfe5c7345c1799412f26beaae36ed6d30603517/Pasted%20image%2020240830111119.png)
+	![Pasted image 20240830111119.png](Attachments/vault/11f7aef0bcc53615.webp)
 - in my old [[Representing Boolean Function with Perceptions|XOR gate]] model i used ReLU for the hidden layer and sigmoid for the output
 - exploding gradients are less about the activation and more about depth/initialization; clipping and [[Normalization|normalization]] ( [[Batch Normalization]] ) handle those

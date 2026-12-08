@@ -36,7 +36,7 @@ NEAT solves this by giving every structural innovation a global ID -- the **inno
 
 ## Genetic Encoding
 
-[![NEATMutations.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/60de30dfcf9be6bbf9ae44552dfbdbb86e2006015df8fb28b96ea5d773be0ef2/NEATMutations.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/60de30dfcf9be6bbf9ae44552dfbdbb86e2006015df8fb28b96ea5d773be0ef2/NEATMutations.png)
+![NEATMutations.png](Attachments/vault/60de30dfcf9be6bb.webp)
 
 A NEAT genome has two gene types:
 

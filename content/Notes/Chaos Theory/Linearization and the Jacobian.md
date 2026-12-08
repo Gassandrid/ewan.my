@@ -27,7 +27,7 @@ This is the bridge between linear and nonlinear dynamics.
 
 We are continuing from [[Sinks, Sources, and Saddles|the previous lecture]] on [[Sinks, Sources, and Saddles#Linear Maps|Linear Maps]]. The key insight: eigenvalues determine everything. They tell us whether a region shrinks, expands, or does both (saddle):
 
-> [![stableUnstableManifolds.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/b16ac073247fcf0eddbd9cf9d20282899c2eb6ca854c01779f8ebbdfbaa83a4a/stableUnstableManifolds.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/b16ac073247fcf0eddbd9cf9d20282899c2eb6ca854c01779f8ebbdfbaa83a4a/stableUnstableManifolds.png)
+> ![stableUnstableManifolds.png](Attachments/vault/b16ac073247fcf0e.webp)
 >
 > _Starting from $\vec{x}_0 = (2, 0)$, successive iterations climb along the $\lambda_1$ eigenvector direction ([[Unstable Manifold|unstable manifold]]). Since $\lambda_1 = \frac{3}{2} > 1$, points expand along this direction. The $\lambda_2$ eigenvector basis forms the [[Stable Manifold|stable manifold]] - points on this line contract toward the origin since $\lambda_2 = \frac{1}{2} < 1$._
 

@@ -16,6 +16,9 @@ author:
 description:
 date: 2026-01-15T08:29:40-05:00
 updated: 2026-01-20T08:42:42-05:00
+aliases:
+  - Chinese Room
+  - Chinese Room Argument
 ---
 ## A short Recap
 
@@ -131,7 +134,7 @@ Up until quite recently, the most widely accepted test for machine intelligence 
 
 The test is quite simple: a human judge engages in a natural language conversation with both a human and a machine, without knowing which is which. If the judge cannot reliably distinguish between the human and the machine, the machine is said to have passed the Turing Test.
 
-[![turingTest.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/33ef51a8b97b5c274853120e3ed294ad3116070c00a9a7762cbc3b45cdec72ac/turingTest.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/33ef51a8b97b5c274853120e3ed294ad3116070c00a9a7762cbc3b45cdec72ac/turingTest.png)
+![turingTest.png](Attachments/vault/33ef51a8b97b5c27.webp)
 
 #### The Chinese Room Argument
 
@@ -141,7 +144,7 @@ The Turing Test has been criticized for not truly measuring intelligence or unde
 
 Do they really understand Chinese? No, they are just manipulating symbols based on rules. This suggests that passing the Turing Test does not necessarily imply true understanding or consciousness.
 
-[![chineseRoomARgument.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/4204551df847bb09d755e9d8dcb00914b24e356a3c0fafb34ef6084bce0153a0/chineseRoomARgument.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/4204551df847bb09d755e9d8dcb00914b24e356a3c0fafb34ef6084bce0153a0/chineseRoomARgument.png)
+![chineseRoomARgument.png](Attachments/vault/4204551df847bb09.webp)
 
 Some suggest that intelligence to solve this arrises from levels of abstraction, where the system is not just manipulating symbols, but also has a model of the world and can reason about it.
 
@@ -183,7 +186,7 @@ In the 1980s, the `if then else` modal had been exhasperated. Researchers began 
 
 In essence, there seems to be a "flow" of sensory input, parrelel, that is processed in a distributed manner, leading to motor output.
 
-[![Connectionism.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/bebd9d699e80c63b4371a16db605ed7bc2b9cab98b9c7b6873791b6e8431302b/Connectionism.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/bebd9d699e80c63b4371a16db605ed7bc2b9cab98b9c7b6873791b6e8431302b/Connectionism.png)
+![Connectionism.png](Attachments/vault/bebd9d699e80c63b.webp)
 
 This was the birth of Artificial Neural Networks (ANNs), which are inspired by the structure and function of biological neural networks in the brain.
 
@@ -197,7 +200,7 @@ It was mostly due to **[[Understanding Deep Learning|deep learning]]**, where we
 
 This allowed for levels of abstraction where nodes in certain layers could learn to recognize simple features, while nodes in higher layers could combine these features to recognize more complex patterns.
 
-[![deepLearningNodes.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/67d35310ad895346f13abb14eb08316b13f2cb625340ab1c997ab4bd280e61cc/deepLearningNodes.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/67d35310ad895346f13abb14eb08316b13f2cb625340ab1c997ab4bd280e61cc/deepLearningNodes.png)
+![deepLearningNodes.png](Attachments/vault/67d35310ad895346.webp)
 
 ---
 
@@ -205,4 +208,4 @@ This allowed for levels of abstraction where nodes in certain layers could learn
 
 The graph below shows how [[Artificial Intelligence]] branches off into several related subfields, giving birth to robotics and consequently [[Evolutionary Robotics]], but on the other side we have things like [[A short history of AI#Connectionism|Connectionism]], leading to [[Computational Neuroscience]] ( my field!! ) 
 
-[![AiRoboticsSubfields.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/6b5b4abd2cba8d8ec92fa9dad2138d73b3e81d7aa229fb722a2ba33a4955c7b4/AiRoboticsSubfields.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/6b5b4abd2cba8d8ec92fa9dad2138d73b3e81d7aa229fb722a2ba33a4955c7b4/AiRoboticsSubfields.png)
+![AiRoboticsSubfields.png](Attachments/vault/6b5b4abd2cba8d8e.webp)

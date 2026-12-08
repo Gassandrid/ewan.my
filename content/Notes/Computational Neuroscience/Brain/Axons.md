@@ -8,7 +8,7 @@ date: 2025-03-30
 class: note
 updated: 2025-06-22
 ---
-[![Pasted image 20250330142602.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/25c18b02fb36acae53cf6091964b137f3b539607da9950b43b35c03f040c83eb/Pasted%20image%2020250330142602.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/25c18b02fb36acae53cf6091964b137f3b539607da9950b43b35c03f040c83eb/Pasted%20image%2020250330142602.png)
+![Pasted image 20250330142602.png](Attachments/vault/25c18b02fb36acae.webp)
 
 [^1]
 

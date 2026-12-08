@@ -66,7 +66,7 @@ $$
 Similar to Stokes' Theorem, the Divergence Theorem can be understood visually and intuitively.
 
 > [!Info] Sketch
-> [![Screenshot 2024-12-11 at 9.26.10 PM.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/419c58e1fbde84cb4a7c27e36055ac5e63b27e92fe535e0006ea758dd1f261db/Screenshot%202024-12-11%20at%209.26.10%20PM.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/419c58e1fbde84cb4a7c27e36055ac5e63b27e92fe535e0006ea758dd1f261db/Screenshot%202024-12-11%20at%209.26.10%20PM.png)
+> ![Screenshot 2024-12-11 at 9.26.10 PM.png](Attachments/vault/419c58e1fbde84cb.webp)
 
 The idea is to chop up $E$ into its volume elements. The idea is to sum up the flux through each volume element.
 
@@ -75,7 +75,7 @@ Observe that flux cancels between adjacent volume elements:
 > [!Info] Sketch
 > "Adjacent" Volume Elements share a **common face.**
 >
-> [![Screenshot 2024-12-11 at 9.27.40 PM.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/b198881c01b28f17df8e46a7fbf2fce4a3eeace70d33a5ca9edb4f6ae2d45cc5/Screenshot%202024-12-11%20at%209.27.40%20PM.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/b198881c01b28f17df8e46a7fbf2fce4a3eeace70d33a5ca9edb4f6ae2d45cc5/Screenshot%202024-12-11%20at%209.27.40%20PM.png)
+> ![Screenshot 2024-12-11 at 9.27.40 PM.png](Attachments/vault/b198881c01b28f17.webp)
 
 When we find the flux through a volume element, we find the flux through each face of the box, The outward normals are exact opposites, so:
 
@@ -106,7 +106,7 @@ When we add together these fluxes, they cancel!
 Consider a volume element with one corner at $(x_{0},y_{0},z_{0})$ and dimensions $\Delta x, \Delta y, \Delta z$. The flux through this element is the sum of the flux across each face.
 
 > [!Info] Sketch
-> [![Screenshot 2024-12-11 at 9.40.50 PM.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/d24d46e67d2d2ae4929b99ffd3094990cbb4656cb07e8a964512670fec1504af/Screenshot%202024-12-11%20at%209.40.50%20PM.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/d24d46e67d2d2ae4929b99ffd3094990cbb4656cb07e8a964512670fec1504af/Screenshot%202024-12-11%20at%209.40.50%20PM.png)
+> ![Screenshot 2024-12-11 at 9.40.50 PM.png](Attachments/vault/d24d46e67d2d2ae4.webp)
 
 We'll find the flux across the front and back faces. The other faces follow a similar pattern.
 

@@ -34,11 +34,11 @@ This is necessary as right now, these vectors only contain a 1-to-1 corresponden
 
 _this case is a $\mathbb{R}^2$ mapping of the vector space, in practice this is extremely high dimensional embedding_
 
-[![VectorEmbeddingMeaning.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/9109844c49cd1213944f65ea387ceb7d287d8b858fddc8179cef17b8965c98ef/VectorEmbeddingMeaning.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/9109844c49cd1213944f65ea387ceb7d287d8b858fddc8179cef17b8965c98ef/VectorEmbeddingMeaning.png)
+![VectorEmbeddingMeaning.png](Attachments/vault/9109844c49cd1213.webp)
 
 One might imagine that as the process of **[[Attention|attention]]** takes place, some "path" is taken into an incrementally more specific and rich context in this high dimensional space.
 
-[![VectorSpaceContextEnrichment.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/ebb6b35419cf3abea23ecc73bdbab6e6397a89b5aa2775786d9919f99f8acb57/VectorSpaceContextEnrichment.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/ebb6b35419cf3abea23ecc73bdbab6e6397a89b5aa2775786d9919f99f8acb57/VectorSpaceContextEnrichment.png)
+![VectorSpaceContextEnrichment.png](Attachments/vault/ebb6b35419cf3abe.webp)
 
 ---
 

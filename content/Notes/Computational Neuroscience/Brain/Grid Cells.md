@@ -24,7 +24,7 @@ aliases:
 
 The arrangement of grid cells' spatial firing fields, equidistant from neighbors, led to a hypothesis that they encode some [[Representation|neural representation]] of [[Euclidean Space]]. Also hints at a mechanism for dynamic computation of relative/self position based on continous updates regarding direction/position.
 
-[![TopologyGridCell.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/f07e783dcbb4ef9d9093619403fb7ef313bff72837935587010f85f1da34cadf/TopologyGridCell.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/f07e783dcbb4ef9d9093619403fb7ef313bff72837935587010f85f1da34cadf/TopologyGridCell.png)
+![TopologyGridCell.png](Attachments/vault/f07e783dcbb4ef9d.webp)
 
 ---
 

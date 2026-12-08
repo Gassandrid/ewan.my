@@ -20,7 +20,7 @@ updated: 2026-02-02T09:11:53-05:00
 
 ### Repeated Random Sub-sampling Validation
 
-[![reSubSample.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/8c62a2f70a3d9f454a8dffbfed26e2188e9654aaa6c3f2bc3b4d14aec4902952/reSubSample.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/8c62a2f70a3d9f454a8dffbfed26e2188e9654aaa6c3f2bc3b4d14aec4902952/reSubSample.png)
+![reSubSample.png](Attachments/vault/8c62a2f70a3d9f45.webp)
 
 Also known as **[[Monte Carlo Simulations|Monte Carlo]] cross-validation**, this method involves randomly splitting the dataset into training and testing data multiple times. Each time, a model is trained on the training set and evaluated on the test set. The results are then averaged to provide an overall performance estimate.
 
@@ -28,7 +28,7 @@ This is a simple and effective method, but it can be computationally expensive, 
 
 ### K-Fold Cross Validation
 
-[![kFoldCross.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/c5b8a84623230424030ad144f64d1b004f9a5a6f3942757a6f6cb420d3ddf9a6/kFoldCross.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/c5b8a84623230424030ad144f64d1b004f9a5a6f3942757a6f6cb420d3ddf9a6/kFoldCross.png)
+![kFoldCross.png](Attachments/vault/c5b8a84623230424.webp)
 
 Splits the dataset into _k_ equally sized folds. The model is trained _k_ times, each time using a different fold as the test set and the remaining _k-1_ folds as the training set. The results are then averaged to provide an overall performance estimate.
 
@@ -68,7 +68,7 @@ We generally:
 
 ## Bias Vs Variance
 
-[![biasVariance.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/6e99713c505a9299df8b7601096be4b424295ceb3da47f00026b94ff710631fd/biasVariance.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/6e99713c505a9299df8b7601096be4b424295ceb3da47f00026b94ff710631fd/biasVariance.png)
+![biasVariance.png](Attachments/vault/6e99713c505a9299.webp)
 
 Analogous to the [[Uncertainty Principle]], there is a trade-off between bias and variance in model performance. Fundamental law of nature, also visible in the [[Fourier Transform]].
 

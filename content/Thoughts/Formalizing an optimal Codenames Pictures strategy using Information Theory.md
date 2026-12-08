@@ -13,11 +13,11 @@ updated: 2025-09-24
 
 The goal is to find a strategy that maximizes the information conveyed by the word and number, ideally leading to the correct cards being chosen with minimal ambiguity.
 
-[![Pasted image 20250924112714.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/bd4a64b25b88990aad51d36d16d4aeb9901af227b25389854fe290feeeb313c4/Pasted%20image%2020250924112714.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/bd4a64b25b88990aad51d36d16d4aeb9901af227b25389854fe290feeeb313c4/Pasted%20image%2020250924112714.png)
+![Pasted image 20250924112714.png](Attachments/vault/bd4a64b25b88990a.webp)
 
 However, we also have to account for the fact that half of the cards belong to the opposing team, and we want to avoid them being chosen. This adds a layer of complexity to our strategy.
 
-[![Pasted image 20250924113131.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/8ce11ef12add78e5f318cb261807401eb8d6e461504373eb4ab36b3aa343ad37/Pasted%20image%2020250924113131.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/8ce11ef12add78e5f318cb261807401eb8d6e461504373eb4ab36b3aa343ad37/Pasted%20image%2020250924113131.png)
+![Pasted image 20250924113131.png](Attachments/vault/8ce11ef12add78e5.webp)
 
 We cannot simply discard using features that are shared with the opposing team, as this would severely limit our options. Instead, we need to find a balance between maximizing the information conveyed about our own cards while minimizing the risk of the opposing team being able to make a correct guess.
 

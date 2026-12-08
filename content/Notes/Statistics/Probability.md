@@ -37,11 +37,11 @@ updated: 2026-11-19T21:50:00-05:00
 	$$
 	P(A \cup B) = P(A) + P(B) - P(A \cap B)
 	$$
-	[![Pasted image 20250115134249.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/00564c5e136764f2502dca50300dc2f4d109719a1f0865e7c6e49d11ba864cbf/Pasted%20image%2020250115134249.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/00564c5e136764f2502dca50300dc2f4d109719a1f0865e7c6e49d11ba864cbf/Pasted%20image%2020250115134249.png)
+	![Pasted image 20250115134249.png](Attachments/vault/00564c5e136764f2.webp)
 	- three events: $P(A \cup B \cup C) = P(A) + P(B) + P(C) - P(A \cap B) - P(A \cap C) - P(B \cap C) + P(A \cap B \cap C)$
-	[![Pasted image 20250115134529.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/c217f8ca4884840dab0a332a34a4db8379538d7dc2aa0018685c50e4346084bb/Pasted%20image%2020250115134529.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/c217f8ca4884840dab0a332a34a4db8379538d7dc2aa0018685c50e4346084bb/Pasted%20image%2020250115134529.png)
+	![Pasted image 20250115134529.png](Attachments/vault/c217f8ca4884840d.webp)
 	- four events, written out
-	[![Pasted image 20250115134857.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/85b9c7ece0b838a7a3362f8a6b4251d0021acfdce5deb578ad435401b86e8a69/Pasted%20image%2020250115134857.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/85b9c7ece0b838a7a3362f8a6b4251d0021acfdce5deb578ad435401b86e8a69/Pasted%20image%2020250115134857.png)
+	![Pasted image 20250115134857.png](Attachments/vault/85b9c7ece0b838a7.webp)
 	$$
 	\begin{align*}
 	P(A \cup B \cup C \cup D) &= P(A) + P(B) + P(C) + P(D) \\

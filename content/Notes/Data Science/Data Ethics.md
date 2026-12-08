@@ -54,7 +54,7 @@ Use the **mesoscale reflection**:
 - consult with implicated members of the gropus above about your question
 - reflect on your biases - talk to different people about your project and get feedback - their "gut check" might be very different than yours
 
-[![DSLCycle.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/0fe1f33e8ec97873f6c02a10a453989f1eb392b03534ab34a831c69b3b42504a/DSLCycle.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/0fe1f33e8ec97873f6c02a10a453989f1eb392b03534ab34a831c69b3b42504a/DSLCycle.png)
+![DSLCycle.png](Attachments/vault/0fe1f33e8ec97873.webp)
 
 ### Obtain Data - Secondary Data
 
@@ -67,7 +67,7 @@ Use the **mesoscale reflection**:
 
 There is also a question of *data stewardship* - a data management plan. One should follow by the FAIR + CARE plan principles, although the usefulness of a such a system has been mitigated by the introduction of generative AI.
 
-[![FairCare.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/904dff76206aa3c491702d5d48e53029115022378271486e76f70ea1b89d8f65/FairCare.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/904dff76206aa3c491702d5d48e53029115022378271486e76f70ea1b89d8f65/FairCare.png)
+![FairCare.png](Attachments/vault/904dff76206aa3c4.webp)
 
 ### Dark Data
 

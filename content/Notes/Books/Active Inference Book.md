@@ -22,4 +22,4 @@ updated: 2026-01-18 12:07:54-05:00
 progress:
 status: reading-list
 ---
-[![InferenceActiveBook.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/7cdaec13dab9d160caaf42a80f050f149de050bd5044a79fdefb92da980bd2bf/InferenceActiveBook.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/7cdaec13dab9d160caaf42a80f050f149de050bd5044a79fdefb92da980bd2bf/InferenceActiveBook.png)
+![InferenceActiveBook.png](Attachments/vault/7cdaec13dab9d160.webp)

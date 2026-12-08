@@ -8,7 +8,7 @@ date: 2025-03-30
 class: note
 updated: 2026-01-10T12:00:42+02:00
 ---
-[![Pasted image 20250330145358.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/30da954b7350fc2de7defdf95081eeca9cd095d2d3c72dea20c595c9a63b301d/Pasted%20image%2020250330145358.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/30da954b7350fc2de7defdf95081eeca9cd095d2d3c72dea20c595c9a63b301d/Pasted%20image%2020250330145358.png)
+![Pasted image 20250330145358.png](Attachments/vault/30da954b7350fc2d.webp)
 
  
 **Dendrites** serve as the conduits of neural signals in the [[Brain|brain]]. Dendrites receive information through the [[Synapses]] and transmit it to the cell body, which then processes the information and sends it to the [[Axons|axon]].[^1]

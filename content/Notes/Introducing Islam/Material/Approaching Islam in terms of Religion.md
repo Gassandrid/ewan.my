@@ -17,4 +17,4 @@ updated: 2025-12-21
 ---
 We only read chapter two for class [[Introducing Islam]], and it is contained here:
 
-[Ernst.Ch2FM.pdf](https://lab.ewan.my/api/lab/v1/loupe/v1/o/055cf7cd11ef77f9a009a3719ef1267ba921953acc0baf7e1546a0222c03ec75/Ernst.Ch2FM.pdf)
+[Ernst.Ch2FM.pdf](Attachments/vault/055cf7cd11ef77f9.pdf)

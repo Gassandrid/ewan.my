@@ -4,14 +4,17 @@ tags:
 created: 2025-04-25
 source: "[[The most beautiful equation in math, explained visually Euler’s Formula]]"
 date: 2025-06-21
-updated: 2025-09-24
+updated: 2026-11-20T22:17:18-05:00
 class:
   - transcript
 ---
+
 _for a [Welch Labs](https://www.youtube.com/watch?v=f8CXG7dS-D0) video_
 
 >[!note]
 > *This is less like my standard math notes, and more like a "story" of eulers formula. It is by far the most elegant math formulation, so I think that fits.*
+> 
+> note 2: i dont think i am ever gonna finish this lmfao
 
 There is a really beautiful concept in the world of [[Mathematics]] that the fundamental equations and functions on the $xy$ plane are just a small part of a more elegant, complete picture of higher dimensional mathematics.
 
@@ -137,7 +140,7 @@ $$
 AREA = \int \sqrt{ a^2 - x^2 } dx
 $$
 
-[![Screenshot 2025-06-07 at 1.41.34 PM.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/6b62b657811e1247eaeba502e1cd0ba4170ce0004e2cf08dbbe55be969b5104a/Screenshot%202025-06-07%20at%201.41.34%20PM.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/6b62b657811e1247eaeba502e1cd0ba4170ce0004e2cf08dbbe55be969b5104a/Screenshot%202025-06-07%20at%201.41.34%20PM.png)
+![Screenshot 2025-06-07 at 1.41.34 PM.png](Attachments/vault/6b62b657811e1247.webp)
 
 Bernoulli realized that if he effectively pulled a square root of $-1$ out of his expression, he was able to evaluate the integral:
 

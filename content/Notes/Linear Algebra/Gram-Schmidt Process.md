@@ -37,7 +37,7 @@ then [[Normalization|normalize]]: $\hat{e}_k = \dfrac{\vec{u}_k}{\|\vec{u}_k\|}$
 
 The projection step $\left(\vec{v}_k \cdot \hat{e}_j\right)\hat{e}_j$ removes the component of $\vec{v}_k$ in the $\hat{e}_j$ direction, leaving only what's orthogonal to everything already in the basis.
 
-[![gramShitFigure.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/f4415b02a8c8e471ae0c53e14708178f700dbed32bbf29d98a7fee9fd6516605/gramShitFigure.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/f4415b02a8c8e471ae0c53e14708178f700dbed32bbf29d98a7fee9fd6516605/gramShitFigure.png)
+![gramShitFigure.png](Attachments/vault/f4415b02a8c8e471.webp)
 
 ## QR Decomposition
 

@@ -34,9 +34,9 @@ In the classic case of $\mu$ parameter of $2$:
 
 **Fully connected** transition graph, between $0\to1$, midline is $\frac{1}{2}$.
 
-[![transitionGraphLR.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/3f1836177153f0e3a41082b84bb1b9787c16c08e007095a4d6e3b59fb0dd125d/transitionGraphLR.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/3f1836177153f0e3a41082b84bb1b9787c16c08e007095a4d6e3b59fb0dd125d/transitionGraphLR.png)
+![transitionGraphLR.png](Attachments/vault/3f1836177153f0e3.webp)
 
-[![RorLTransitionTree.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/40b3ee3e4adceb2b2006575a2d64b5620f80388cce61979bfbd354fec115a753/RorLTransitionTree.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/40b3ee3e4adceb2b2006575a2d64b5620f80388cce61979bfbd354fec115a753/RorLTransitionTree.png)
+![RorLTransitionTree.png](Attachments/vault/40b3ee3e4adceb2b.webp)
 
 ---
 

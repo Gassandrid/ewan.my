@@ -27,4 +27,4 @@ Goes something along the lines of:
 3. cross correlation matrix computed between the two embeddings
 4. [[Loss Functions|loss function]] consists of an invariance term, forcing the diagonal of the matrix to be 1 and ensuring network always invariant to image distortions, and also a redundancy reduction term to push the off-diagonal elements closer to 0, decorrelates different components of [[Representation|representation vector]].
 
-[![architectureBarlowTwins.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/3392a2299c47f95a5b47b12dfb12aaf16508038ab36c9f85368ebcd59adf2f50/architectureBarlowTwins.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/3392a2299c47f95a5b47b12dfb12aaf16508038ab36c9f85368ebcd59adf2f50/architectureBarlowTwins.png)
+![architectureBarlowTwins.png](Attachments/vault/3392a2299c47f95a.webp)

@@ -25,7 +25,7 @@ Where we do evolutionary robotidcs on a physical robot directly. Emphasis on imp
 > - Diameter: 55 mm
 > - Could perform experiments on a table, rather than in a large arena.
 >
-> [![Khepara.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/1f44923e226e5df7d7bfb7951afa2793b5b71176ec191cad6d3e19c85f318aa4/Khepara.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/1f44923e226e5df7d7bfb7951afa2793b5b71176ec191cad6d3e19c85f318aa4/Khepara.png)
+> ![Khepara.png](Attachments/vault/1f44923e226e5df7.webp)
 
 ### How Italian Approach Learns
 
@@ -36,7 +36,7 @@ For the example of simple navigation through a maze, the Italian Approach has tw
 
 Robot is given the NN architecture shown.
 
-[![ItalianRobotArchitecture.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/5c8b07da666c1b1375beb3c65cf3a72568bfc46b46d38d8ebb1b4b01e3a38ce5/ItalianRobotArchitecture.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/5c8b07da666c1b1375beb3c65cf3a72568bfc46b46d38d8ebb1b4b01e3a38ce5/ItalianRobotArchitecture.png)
+![ItalianRobotArchitecture.png](Attachments/vault/5c8b07da666c1b13.webp)
 
 **Robot’s wheels can:**
 

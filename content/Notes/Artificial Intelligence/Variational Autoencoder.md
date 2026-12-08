@@ -19,7 +19,7 @@ updated: 2026-01-21T12:47:31-05:00
 This is especially useful for generative tasks like [[Diffusion in Machine Learning|diffusion]] models, where the goal is to generate new data [[Sample|samples]] that resemble the training data, but are not identical to any specific training example. By sampling from the learned latent space, VAEs can produce diverse outputs that capture the underlying structure of the data. Now, instaed of generating a single output for a given input, the model takes a sample from its learned probabilisty distribution, allowing for variability and creativity in the generated outputs.
 
 
-[![VAE.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/99b19decae7247336039aeed71c9d62daad773f82ede9ad5f368bab26e9a03e3/VAE.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/99b19decae7247336039aeed71c9d62daad773f82ede9ad5f368bab26e9a03e3/VAE.png)
+![VAE.png](Attachments/vault/99b19decae724733.webp)
 
 ---
 

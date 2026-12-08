@@ -16,4 +16,4 @@ updated: 2025-09-03
 
 It is introduced in a recursive dialogue between two characters, [[Achilles]] and [[The Tortoise|the Tortoise]], who discuss the nature of [[I am a strange loop|self-reference]] and recursion. The dialogue explores how definitions can be nested within each other, leading to complex and often paradoxical situations.
 
-[![EscherTeselation.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/da094ba96980528ddf4de546a4dcb29671e0dcfc05e4d643b756a6465bdf4c91/EscherTeselation.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/da094ba96980528ddf4de546a4dcb29671e0dcfc05e4d643b756a6465bdf4c91/EscherTeselation.png)
+![EscherTeselation.png](Attachments/vault/da094ba96980528d.webp)

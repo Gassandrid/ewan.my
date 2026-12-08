@@ -22,7 +22,7 @@ Beyond the classic structures of a [[Neuron]] ( [[Notes/Computational Neuroscien
 
 We also have **Glial Cells**, which provide structural support, insulation (myelin), and nutrients to neurons. They also play a role in synaptic transmission and circuit plasticity.
 
-[![GleMicrocircuit.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/735f6411ebef6cf9e268aa9487ab08d33f429c61ab99f3a95ee3faf6ed5b3efc/GleMicrocircuit.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/735f6411ebef6cf9e268aa9487ab08d33f429c61ab99f3a95ee3faf6ed5b3efc/GleMicrocircuit.png)
+![GleMicrocircuit.png](Attachments/vault/735f6411ebef6cf9.webp)
 
 This figure is a theoretical microcircuit from paper [[ellenbergerBackpropagationSpaceTime2025b]] [@ellenbergerBackpropagationSpaceTime2025b]
 
@@ -56,7 +56,7 @@ Pathak, A., Brincat, S. L., Organtzidis, H., Strey, H. H., Senneff, S., Antzoula
 
 This is a big one. A lot of the modern papers I see focus on trying to bridge machine learning, dynamical systems, and [[Neural Circuit]] together for integrated repre%sentation notes. A good example is [[Biomimetic model of corticostriatal micro-assemblies]].
 
-Ask Gemini about learning this, see fragment [[2025-12-28-0022 full phd self study plan]] for part of the idea.
+Ask Gemini about learning this. now queued in [[Research Self-Study]].
 
 <https://en.wikipedia.org/wiki/Neural_circuit>
 

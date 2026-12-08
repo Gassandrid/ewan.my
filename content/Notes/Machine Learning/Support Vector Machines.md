@@ -21,7 +21,7 @@ In plain english, they seek to find a "road" in the feature space that separates
 
 > $H_{1}$ does not separate the classes. $H_{2}$ does, but only with a small margin. $H_{3}$ separates them with the maximal margin.
 >
-> [![SVM.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/0811430e47cdb2fd0a4153515c59b1aa04742ae436a0df122ebaf18c7201e1da/SVM.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/0811430e47cdb2fd0a4153515c59b1aa04742ae436a0df122ebaf18c7201e1da/SVM.png)
+> ![SVM.png](Attachments/vault/0811430e47cdb2fd.webp)
 
 ---
 
@@ -29,7 +29,7 @@ In plain english, they seek to find a "road" in the feature space that separates
 
 Margins serve to increase the classifier's robustness to noise and improve generalization to unseen data.
 
-[![hardVsSoftMarginSVM.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/dd0056b3cb7a367796be78fac8fc90be439fd0a4b2083d3a29f348fa40cc97fc/hardVsSoftMarginSVM.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/dd0056b3cb7a367796be78fac8fc90be439fd0a4b2083d3a29f348fa40cc97fc/hardVsSoftMarginSVM.png)
+![hardVsSoftMarginSVM.png](Attachments/vault/dd0056b3cb7a3677.webp)
 
 Hard margins will strictly impose all instances to be correctly classified, meaning no data points can fall within the margin or on the wrong side of the hyperplane.
 
@@ -45,7 +45,7 @@ Linear SVMs work very well, however there will always be datasets that are not e
 
 The trick we use is to "transform" the data and THEN apply a linear SVM in this transformed space. The transformation is done using a kernel function, which computes the inner product of the data points in the transformed space without explicitly performing the transformation.
 
-[![nonLinearSVM.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/08786938e5ccafe6cfc2cdddc5d3856c80e4bce31b839b541fdef4bc1d59f3b3/nonLinearSVM.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/08786938e5ccafe6cfc2cdddc5d3856c80e4bce31b839b541fdef4bc1d59f3b3/nonLinearSVM.png)
+![nonLinearSVM.png](Attachments/vault/08786938e5ccafe6.webp)
 
 The classic case as seen above is the squaring, where the transformation is $\phi(x_1, x_2) = (x_1^2, \sqrt{2}x_1x_2, x_2^2)$.
 

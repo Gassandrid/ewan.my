@@ -28,9 +28,9 @@ We can enrich optimization not just by scalar outcome, but by moves played. Use 
 - We *could* do [[BrainAccess HALO]]? I dont know if it will leverage much as our EEG is quite weak but also cannot even be worn during the game if we are doing [[tDCS and the Steerable Manifold|tDCS]]. Of course we could always do tDCS/eeg outside of the main game loop(instead focusing on the learning phase), however that is to be decided in the future.
 - [[09-07-2026]] 12:28 something that could also be done is to curate [[Consuming and Choosing Content Effectively|content consumption]] by specific errors i make in positional chess. Lichess might be a better platform for this, especially with their unlimited puzzles and puzzle matching algorithm.
 
-## Anki and Chess.com Learning Loop
+## Position drills instead of Anki
 
-Anki should be the selective retention and scheduled-recall layer inside this system, not the chess environment or the optimization target. It is best suited to a small number of opening decisions, theoretical endgames, recurring strategic structures, and expensive mistakes extracted from my own games.
+- [[12-01-2026]] chess cards in anki are just puzzles with worse ux. better: a small site that serves positions from my own games, i play the move, and each position carries the concept it tests ( what would have been the card ). stockfish grades the move, and the concept is rescheduled from that result
 
 [[ActivityWatch]] can align games and learning sessions with consumed material.
 

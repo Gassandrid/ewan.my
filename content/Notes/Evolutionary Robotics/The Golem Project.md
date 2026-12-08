@@ -27,7 +27,7 @@ meant as an attempt to solve the **[[Reality Gap|reality gap]]** (the discrepanc
 	- 3d printing is great, but it is limited to the static, plastic pieces of the process. All the active mechanical components still had to be added manually.
 3. snap in motors and complex components (human in the loop)
 
-[![ModelgolemProject.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/3170c9f8d5c7a4ea4ec58eb2916b0a942b08ae45e694b5f8c12c3e2ad1087483/ModelgolemProject.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/3170c9f8d5c7a4ea4ec58eb2916b0a942b08ae45e694b5f8c12c3e2ad1087483/ModelgolemProject.png)
+![ModelgolemProject.png](Attachments/vault/3170c9f8d5c7a4ea.webp)
 
 ### Genotype Encoding
 
@@ -92,11 +92,11 @@ One mutation was applied to each newly created genome. Every time a mutation add
 
 **From one generation**:
 
-[![Screenshot 2026-03-17 at 9.26.30 AM.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/7249e12f4585a40ac35d5e01235f6cf366f1935ca6e9b4e813297069ff69a242/Screenshot%202026-03-17%20at%209.26.30%20AM.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/7249e12f4585a40ac35d5e01235f6cf366f1935ca6e9b4e813297069ff69a242/Screenshot%202026-03-17%20at%209.26.30%20AM.png)
+![Screenshot 2026-03-17 at 9.26.30 AM.png](Attachments/vault/7249e12f4585a40a.webp)
 
 **From varying generations across one "run"**:
 
-[![Screenshot 2026-03-17 at 9.27.16 AM.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/55f67e467fbd1f7b0be2b79b98034b7a560bbeee2a563b30b81d7ff679736760/Screenshot%202026-03-17%20at%209.27.16%20AM.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/55f67e467fbd1f7b0be2b79b98034b7a560bbeee2a563b30b81d7ff679736760/Screenshot%202026-03-17%20at%209.27.16%20AM.png)
+![Screenshot 2026-03-17 at 9.27.16 AM.png](Attachments/vault/55f67e467fbd1f7b.webp)
 
 ---
 
@@ -104,7 +104,7 @@ One mutation was applied to each newly created genome. Every time a mutation add
 
 Top to bottom is generation timeline, the links display similarity of ancestry. Gives a sense of *which ancestors lead to success*
 
-[![phylogeneticTree.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/ccf514d0600a96c13e61e7c1035b522ee9fe8015746c0e02f541fee271e8bc3a/phylogeneticTree.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/ccf514d0600a96c13e61e7c1035b522ee9fe8015746c0e02f541fee271e8bc3a/phylogeneticTree.png)
+![phylogeneticTree.png](Attachments/vault/ccf514d0600a96c1.webp)
 
 We can see **macro evolutionary events**
 

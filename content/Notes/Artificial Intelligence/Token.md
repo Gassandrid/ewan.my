@@ -19,4 +19,4 @@ A token is simply an internal representation for Natural Language Processing mod
 
 This has been found to improve accuracy over simply just embedding the word, as some combinations encode general meaning regardless of the word ( example: token**ization**, the "ization" has meaning across words. )
 
-[![TokenizationDemo.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/aeca4237c7717dfa238bce449524db3bb08a390fd2a9c2099ef3c53ec1e87a6e/TokenizationDemo.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/aeca4237c7717dfa238bce449524db3bb08a390fd2a9c2099ef3c53ec1e87a6e/TokenizationDemo.png)
+![TokenizationDemo.png](Attachments/vault/aeca4237c7717dfa.webp)

@@ -21,7 +21,7 @@ date: 2024-10-06
 updated: 2026-11-19T19:40:11-05:00
 ---
 
-[![gradDescent.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/d62d72080aab29e37bfa4ab9c7f7e428e75637f3163f5be888fd7a04d9b8c744/gradDescent.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/d62d72080aab29e37bfa4ab9c7f7e428e75637f3163f5be888fd7a04d9b8c744/gradDescent.png)
+![gradDescent.png](Attachments/vault/d62d72080aab29e3.webp)
 
 - **gradient descent** is the base optimizer under basically all of deep learning: nudge the [[Parameter|parameters]] $\theta$ a little downhill on the [[Loss Functions|loss]] $J(\theta)$, repeat
 	- intuition: walking down hilly terrain in fog, you only feel the slope under your feet so you step the steepest way down

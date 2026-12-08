@@ -12,9 +12,8 @@ tags:
   - research
 related:
   - "[[Zuna]]"
-  - "[[TRIBE v2 model architecture and implementation]]"
 date: 2026-03-30T09:53:06-04:00
-updated: 2026-07-30T10:54:32-07:00
+updated: 2026-11-20T22:15:59-05:00
 description: A Predictive Foundation Model Trained to Understand How the Human Brain Processes Complex Stimuli
 ---
 
@@ -24,25 +23,10 @@ What makes this model of particular interest is the idea of [[In Silico]] experi
 
 - I explored this a bit in [[Maximizing Activation through Differentiable Content Consumption]], like others, where we walk the gradient on a frozen tribe v2 to turn the objective arround: producing video stimulus that create the maximum possible activation in a given region of the brain.
 	- This is also being explored in new papers like **[NEvo](https://nevo-project.epfl.ch/)**
-
----
-
-## Clipped Source
-
-Understanding how the human brain processes the world around us is one of the greatest open challenges in neuroscience. Breakthroughs here could transform how we understand and treat neurological conditions affecting hundreds of millions of people — and improve AI systems by directly guiding their development from neuroscientific principles.
-
-Today, we're announcing TRIBE v2: our first AI model of human brain responses to sights, sounds, and language. Building on our [Algonauts 2025 award-winning model](https://arxiv.org/html/2508.10784v1), which was trained on the low-resolution fMRI recordings of four individuals, we leverage a massive dataset of more than 700 healthy volunteers who were presented with a wide variety of media, including images, podcasts, videos, and text. TRIBE v2 reliably predicts high-resolution fMRI brain activity — enabling zero-shot predictions for new subjects, languages, and tasks — and consistently outperforms standard modeling approaches. By creating a digital model of the human brain, researchers can rapidly test hypotheses about its underlying functions without the need for human subjects in every experiment.
-
-To accelerate the pace of neuroscience discovery and open up new avenues for clinical practice, we’re sharing a research paper, along with model weights and code, under a CC BY-NC license. We also invite everyone to explore TRIBE v2 on our demo website. By sharing this work, we hope to help accelerate neuroscience research that will unlock scientific and clinical breakthroughs for the greater good.
-
-**Read the Paper**
-
-https://ai.meta.com/research/publications/a-foundation-model-of-vision-audition-and-language-for-in-silico-neuroscience/
-
-**Download the Code**
-
-https://github.com/facebookresearch/tribev2
-
-**Download the Model**
-
-https://huggingface.co/facebook/tribev2
+- also a good example of [[NeuralSet]] being used, very good library for which I have had a lot of fun with. would love to explore applications for foundation models synthesizing sparse signals
+- **architecture**
+	- semantic encoders
+		- text: Llama-3.2-3B embeddings using word-timed transcripts
+		- audio: Wav2Vec-BERT embeddings using audio chunks
+		- video: [[mur-labadiaVJEPA21Unlocking2026|VJEPA2]] embeddings from 4s video windows
+	- target: fMRI extracted at 1 Hz, offset by 5s for hemodynamic lag

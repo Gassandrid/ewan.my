@@ -18,7 +18,7 @@ updated: 2026-02-20T10:03:25-05:00
 
 ## Sink at Origin (Stable Fixed Point)
 
-> [![sinkAtOriginHenon.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/8ecf713a0ca8d39567c42d1e7a677ed651e487b24bbe615d314864f87a10d48a/sinkAtOriginHenon.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/8ecf713a0ca8d39567c42d1e7a677ed651e487b24bbe615d314864f87a10d48a/sinkAtOriginHenon.png)
+> ![sinkAtOriginHenon.png](Attachments/vault/8ecf713a0ca8d395.webp)
 >
 > _A neighborhood N (red circle) centered at the origin contracts under the map f to a smaller region f(N) (green irregular shape) strictly contained within N._
 
@@ -26,7 +26,7 @@ At a [[Attracting fixed point|sink]], both eigenvalues of the [[Jacobian]] have 
 
 ## Source at Origin (Unstable Fixed Point - Repeller)
 
-> [![sourceAtOriginHenon.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/9eb10ba9020ef02b9c09238b3fd066473ee06020159dd1d3e8e1396059b2eabb/sourceAtOriginHenon.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/9eb10ba9020ef02b9c09238b3fd066473ee06020159dd1d3e8e1396059b2eabb/sourceAtOriginHenon.png)
+> ![sourceAtOriginHenon.png](Attachments/vault/9eb10ba9020ef02b.webp)
 >
 > _A neighborhood N (tan/beige inner circle) expands under the map to a larger region f(N) (green irregular shape) that extends beyond the original neighborhood._
 
@@ -34,7 +34,7 @@ At a [[Repelling fixed point|source]], both eigenvalues have absolute value grea
 
 ## Saddle at Origin (Hyperbolic Fixed Point)
 
-> [![saddleAtOriginHenon.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/532b310ecb7636cbad9792cc619f5278cd8f772739a7f3e530eadc5e85fab65f/saddleAtOriginHenon.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/532b310ecb7636cbad9792cc619f5278cd8f772739a7f3e530eadc5e85fab65f/saddleAtOriginHenon.png)
+> ![saddleAtOriginHenon.png](Attachments/vault/532b310ecb7636cb.webp)
 >
 > _A neighborhood N experiences both contraction and expansion. The red region shows the [[Stable Manifold|stable manifold]] (attracting direction), while the green lobes of f(N) show the [[Unstable Manifold|unstable manifold]] (repelling direction). The image stretches along one axis while contracting along another._
 
@@ -119,7 +119,7 @@ $$
 
 > Applying the linear map $A$ to an eigenvector $\vec{v}_{0}$ simply scales the vector by the eigenvalue $\lambda$. Repeated applications of $A$ scale the vector by successive powers of $\lambda$.
 
-[![eigenVectorMapping.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/3068e3157e3d16f20e59568b885125b1fe84d9cb70f014ac2ba316a52cf5c4b8/eigenVectorMapping.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/3068e3157e3d16f20e59568b885125b1fe84d9cb70f014ac2ba316a52cf5c4b8/eigenVectorMapping.png)
+![eigenVectorMapping.png](Attachments/vault/3068e3157e3d16f2.webp)
 
 Say we have the matrix:
 
@@ -162,7 +162,7 @@ $$
 
 **Yields:**
 
-> [![stableUnstableManifolds.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/b16ac073247fcf0eddbd9cf9d20282899c2eb6ca854c01779f8ebbdfbaa83a4a/stableUnstableManifolds.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/b16ac073247fcf0eddbd9cf9d20282899c2eb6ca854c01779f8ebbdfbaa83a4a/stableUnstableManifolds.png)
+> ![stableUnstableManifolds.png](Attachments/vault/b16ac073247fcf0e.webp)
 >
 > _Starting from $\vec{x}_0 = (2, 0)$, successive iterations climb along the $\lambda_1$ eigenvector direction (unstable manifold). Since $\lambda_1 = \frac{3}{2} > 1$, points expand along this direction. The $\lambda_2$ eigenvector basis forms the stable manifold - points on this line contract toward the origin since $\lambda_2 = \frac{1}{2} < 1$._
 

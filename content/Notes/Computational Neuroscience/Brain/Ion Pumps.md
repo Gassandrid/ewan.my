@@ -9,7 +9,7 @@ updated: 2025-04-22
 ---
 Unlike [[Ion Channels]], which are a passive transport mechanism, Ion Pumps are active transport mechanisms that use ATP to move ions against their concentration gradient. This is essential for maintaining the resting [[Membrane Potential|membrane potential]] and the overall ionic balance of the cell. 
 
-[![Pasted image 20250422131644.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/b578416e9a6969d6d43ca4dea3efba2d0363cf7def47267ae845f6898a94b4a7/Pasted%20image%2020250422131644.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/b578416e9a6969d6d43ca4dea3efba2d0363cf7def47267ae845f6898a94b4a7/Pasted%20image%2020250422131644.png)
+![Pasted image 20250422131644.png](Attachments/vault/b578416e9a6969d6.webp)
 
 ---
 

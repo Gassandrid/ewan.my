@@ -71,11 +71,11 @@ updated: 2026-02-26T22:32:46-05:00
 
 case for ack corruption where retransmission causes duplication
 
-[![Screenshot 2026-02-26 at 10.27.52 PM.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/038c3ecf2787c50f509d5a54b612f60757c3d2c7cdea72825dd6aef5c38920f4/Screenshot%202026-02-26%20at%2010.27.52%20PM.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/038c3ecf2787c50f509d5a54b612f60757c3d2c7cdea72825dd6aef5c38920f4/Screenshot%202026-02-26%20at%2010.27.52%20PM.png)
+![Screenshot 2026-02-26 at 10.27.52 PM.png](Attachments/vault/038c3ecf2787c50f.webp)
 
 case for nak corruption where lost goes is not recovered
 
-[![Screenshot 2026-02-26 at 10.28.27 PM.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/294091d4a496b443c6a9aa6efca31c0b8672be062460f8734193cfd0354bcb52/Screenshot%202026-02-26%20at%2010.28.27%20PM.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/294091d4a496b443c6a9aa6efca31c0b8672be062460f8734193cfd0354bcb52/Screenshot%202026-02-26%20at%2010.28.27%20PM.png)
+![Screenshot 2026-02-26 at 10.28.27 PM.png](Attachments/vault/294091d4a496b443.webp)
 
 > Fix (rdt2.1): add sequence numbers so the receiver can detect and discard duplicates, making retransmit-on-any-ambiguity safe.
 
@@ -90,9 +90,9 @@ Used a mermaid diagram, as they have a tool for these exact kinds of conversatio
 
 > [!Success] Answer
 
-[![Screenshot 2026-02-26 at 10.32.16 PM.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/fe397990e4850e23540fda8a874d885dacd02ff4f5be6c54c73df00eebe7a561/Screenshot%202026-02-26%20at%2010.32.16%20PM.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/fe397990e4850e23540fda8a874d885dacd02ff4f5be6c54c73df00eebe7a561/Screenshot%202026-02-26%20at%2010.32.16%20PM.png)
+![Screenshot 2026-02-26 at 10.32.16 PM.png](Attachments/vault/fe397990e4850e23.webp)
 
-[![Screenshot 2026-02-26 at 10.32.38 PM.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/0a70c2cd601f9532321a35158ad5fcee41de9b0674d3445f76b097ff7315dc8d/Screenshot%202026-02-26%20at%2010.32.38%20PM.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/0a70c2cd601f9532321a35158ad5fcee41de9b0674d3445f76b097ff7315dc8d/Screenshot%202026-02-26%20at%2010.32.38%20PM.png)
+![Screenshot 2026-02-26 at 10.32.38 PM.png](Attachments/vault/0a70c2cd601f9532.webp)
 
 ## Problem 5 (16 points).
 

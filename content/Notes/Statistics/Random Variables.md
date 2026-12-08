@@ -32,7 +32,7 @@ updated: 2026-11-19T22:02:13-05:00
 - **continuous**: any value in a range, infinitely divisible ( "infinite precision" ), like a person's height
 	- described by a density $f(x)$, probabilities are areas under it, $P(X = x) = 0$ for any single value
 
-[![Pasted image 20250203132622.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/7025105bbfc126ac7d08de87a080d43818158126b160f2263782bc0181dea57d/Pasted%20image%2020250203132622.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/7025105bbfc126ac7d08de87a080d43818158126b160f2263782bc0181dea57d/Pasted%20image%2020250203132622.png)
+![Pasted image 20250203132622.png](Attachments/vault/7025105bbfc126ac.webp)
 
 - the [[Expected Value of Discrete Random Variables|expected value]] is the balancing point ( fulcrum ) of the pmf, the variance the spread around it
 

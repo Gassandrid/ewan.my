@@ -32,7 +32,7 @@ Few terms to introduce:
 
 In more standard [[Machine Learning|machine learning]], we just refer to these as "neurons" and "connections".
 
-[![BraitenbergNeurons.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/a82ff7217fcb26ba9ee73f1b864946c182e3bfc2291d77372d396af1e2f1a9d9/BraitenbergNeurons.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/a82ff7217fcb26ba9ee73f1b864946c182e3bfc2291d77372d396af1e2f1a9d9/BraitenbergNeurons.png)
+![BraitenbergNeurons.png](Attachments/vault/a82ff7217fcb26ba.webp)
 
 In the case of the **Braitenberg** vehicles, we had 4 neurons, two inputs and two outputs. There were no "deep" layers or connections, and all the connections did was "criss cross" the inputs and outputs with a particilar weight.
 
@@ -49,7 +49,7 @@ We then apply the activation function to the weighted sum of inputs plus bias to
 
 This is were things get a bit more novel. In the case of the **Braitenberg** vehicles, the activation function was simply **linear** - the more input you had, the more output you got. However, in more complex neural networks, we often use non-linear [[Activation Functions|activation functions]] to introduce complexity and allow the network to learn more intricate patterns.
 
-[![ActFunctionsRobotics.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/e7fc92b8ff96696fbdef4d97676314370335fa87b5bd6b8de7936ab084fee080/ActFunctionsRobotics.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/e7fc92b8ff96696fbdef4d97676314370335fa87b5bd6b8de7936ab084fee080/ActFunctionsRobotics.png)
+![ActFunctionsRobotics.png](Attachments/vault/e7fc92b8ff96696f.webp)
 
 ---
 
@@ -57,7 +57,7 @@ This is were things get a bit more novel. In the case of the **Braitenberg** veh
 
 The most basic example is those of the logic gates, with two inputs and one output. By adjusting the weights and biases, we can create networks that behave like AND, OR, and NOT gates.
 
-[![LogicGateNetwork.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/ac69b7843034b09e0978a50998b2594009a3c0ead060c7ed904d3ad89ae0438f/LogicGateNetwork.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/ac69b7843034b09e0978a50998b2594009a3c0ead060c7ed904d3ad89ae0438f/LogicGateNetwork.png)
+![LogicGateNetwork.png](Attachments/vault/ac69b7843034b09e.webp)
 
 The best way to think about these shallow networks is as a linear "fold", where one side is classified as a 0 and the other as a 1. It is quite literally just a line drawn on a 2D plane at this scale.
 
@@ -65,7 +65,7 @@ The best way to think about these shallow networks is as a linear "fold", where 
 
 If you think about the plot of the two inputs on the 2d plane, you can imageine the line that would be drawn to classify all the other gates. But, in this case, there is no single line you can draw to seperate the 1s from the 0s. This is why we need deeper networks with more layers to solve more complex problems.
 
-[![XorExcalidrawShallowNetwork.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/161d653d5573adaa7b5296427ddfe07633a6437cec54be2b43450cd4331e794b/XorExcalidrawShallowNetwork.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/161d653d5573adaa7b5296427ddfe07633a6437cec54be2b43450cd4331e794b/XorExcalidrawShallowNetwork.png)
+![XorExcalidrawShallowNetwork.png](Attachments/vault/161d653d5573adaa.webp)
 
 ---
 
@@ -81,4 +81,4 @@ Unfortunately backpropagation is prone to a new issue: **[[Overfitting|overfitti
 
 This usually happens when the network starts trying to learn the noise of the data, rather than the latent distribution. There are some techniques using bayesian probability theory called [[Variational Inference]] that treat noise as a [[Probability Distribution|probability distribution]] to be modeled, rather than a set of points to be learned.
 
-[![overfititngEvo.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/a6355fe8e2833294bf56242166cc3dae484da6cf310a259d3c01cbba8ce53b6e/overfititngEvo.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/a6355fe8e2833294bf56242166cc3dae484da6cf310a259d3c01cbba8ce53b6e/overfititngEvo.png)
+![overfititngEvo.png](Attachments/vault/a6355fe8e2833294.webp)

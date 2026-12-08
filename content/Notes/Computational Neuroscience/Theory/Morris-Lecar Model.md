@@ -48,4 +48,4 @@ Parameters/Constants
 
 Great example is a sub critical [[Andronov Hopf Bifurcation]]
 
-[![kirsanovHopfBifurcationSub.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/01baa3a834de59f662e2aac4be124c143b9e583a6200e166f60300aaac2a531a/kirsanovHopfBifurcationSub.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/01baa3a834de59f662e2aac4be124c143b9e583a6200e166f60300aaac2a531a/kirsanovHopfBifurcationSub.png)
+![kirsanovHopfBifurcationSub.png](Attachments/vault/01baa3a834de59f6.webp)

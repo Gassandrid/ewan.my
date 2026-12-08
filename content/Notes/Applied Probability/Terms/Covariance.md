@@ -25,7 +25,7 @@ $$
 Cov(X, Y) = E\big[(X - E(X))(Y - E(Y))\big] = E(XY) - E(X)E(Y)
 $$
 
-[![pooledCovariance.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/2cede6e63cda7f160e36496e3be0e877aa6e5337c15e95f1d2a096d91d94875e/pooledCovariance.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/2cede6e63cda7f160e36496e3be0e877aa6e5337c15e95f1d2a096d91d94875e/pooledCovariance.png)
+![pooledCovariance.png](Attachments/vault/2cede6e63cda7f16.webp)
 
 - properties
 	- $Cov(X, X) = Var(X)$ and $Cov(X, Y) = Cov(Y, X)$

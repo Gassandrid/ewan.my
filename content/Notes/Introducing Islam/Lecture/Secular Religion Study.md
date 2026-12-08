@@ -47,7 +47,7 @@ Any time you hear "good muslim", "real muslim", "true muslim", "authentic muslim
 
 ## Who Are Muslims?
 
-[![Pasted image 20250829122950.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/f517965b4ae865807814b1e3ad98a97d516f5e985e4b1e58290c66a9e644085f/Pasted%20image%2020250829122950.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/f517965b4ae865807814b1e3ad98a97d516f5e985e4b1e58290c66a9e644085f/Pasted%20image%2020250829122950.png)
+![Pasted image 20250829122950.png](Attachments/vault/f517965b4ae86580.webp)
 
 Some things you might notice from this chart is the that Middle East has a **minority** of the world's muslims. The largest populations are in South Asia (India, Pakistan, Bangladesh) and Indonesia.
 

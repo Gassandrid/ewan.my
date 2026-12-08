@@ -19,7 +19,7 @@ date: 2024-09-12
 updated: 2026-11-19T19:40:11-05:00
 ---
 
-[![Screenshot 2024-09-17 at 10.22.28 AM.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/37f389da419511b81eab1e20842bc6374b0c34287b7a71ded8c0cddddf7ef953/Screenshot%202024-09-17%20at%2010.22.28%20AM.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/37f389da419511b81eab1e20842bc6374b0c34287b7a71ded8c0cddddf7ef953/Screenshot%202024-09-17%20at%2010.22.28%20AM.png)
+![Screenshot 2024-09-17 at 10.22.28 AM.png](Attachments/vault/37f389da419511b8.webp)
 
 - **normalization** ( feature scaling ) puts numeric features on a common scale so none wins just because its units are bigger, a standard [[Machine Learning|machine learning]] preprocessing step
 	- example: house size in square feet ( ~1000s ) next to bedroom count ( 1 to 5 ); unscaled, every distance and gradient is about square feet

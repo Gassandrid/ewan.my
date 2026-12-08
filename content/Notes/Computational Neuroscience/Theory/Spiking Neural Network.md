@@ -32,4 +32,4 @@ $$
 
 Much harder to train since spiking is non differentiable so [[Gradient Descent]] is not viable.
 
-[![SNN.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/f74a21dcf6279f5a166bf07174887fd1d02124d794ab5bbe4fe49defabd263bd/SNN.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/f74a21dcf6279f5a166bf07174887fd1d02124d794ab5bbe4fe49defabd263bd/SNN.png)
+![SNN.png](Attachments/vault/f74a21dcf6279f5a.webp)

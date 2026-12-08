@@ -16,7 +16,7 @@ aliases:
 date: 2024-09-12
 updated: 2026-11-19T19:40:11-05:00
 ---
-[![Screenshot 2024-09-17 at 10.22.04 AM.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/0531613dd8f8b675d7c1b01ebb0271a3b0a6e29782ad14f3563c73e16c319105/Screenshot%202024-09-17%20at%2010.22.04%20AM.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/0531613dd8f8b675d7c1b01ebb0271a3b0a6e29782ad14f3563c73e16c319105/Screenshot%202024-09-17%20at%2010.22.04%20AM.png)
+![Screenshot 2024-09-17 at 10.22.04 AM.png](Attachments/vault/0531613dd8f8b675.webp)
 
 - [[Normalization]] moved inside the [[Neural Networks|network]]: standardize each feature over the minibatch, then let the network undo it if it wants
 	$$

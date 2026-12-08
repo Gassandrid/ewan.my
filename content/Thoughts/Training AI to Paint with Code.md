@@ -18,7 +18,7 @@ Recently I have also been playing around with [[Simone Conradi]]'s Eigen creatur
 
 More generally, I think this approach is the kind of "non slop" artisitic experimentation I would love to see AI go. It reminds me of this chart my friend sent me:
 
-[![sloppinessVsHumannessGraph.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/0ed73889f3404df4a582da894f9ceceff7bb7cff57a655e8a082bfe14cc93f20/sloppinessVsHumannessGraph.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/0ed73889f3404df4a582da894f9ceceff7bb7cff57a655e8a082bfe14cc93f20/sloppinessVsHumannessGraph.png)
+![sloppinessVsHumannessGraph.png](Attachments/vault/0ed73889f3404df4.webp)
 
 ---
 

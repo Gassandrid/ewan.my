@@ -13,7 +13,7 @@ related:
 author:
 description:
 ---
-[![Pasted image 20250411134040.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/8fa361e6da3e2e83df0162ea04c003d28c4c9cf1d8da02dd203961d96e260673/Pasted%20image%2020250411134040.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/8fa361e6da3e2e83df0162ea04c003d28c4c9cf1d8da02dd203961d96e260673/Pasted%20image%2020250411134040.png)
+![Pasted image 20250411134040.png](Attachments/vault/8fa361e6da3e2e83.webp)
 
 **Ion Channels** act as the brains of the cell, allowing ions to flow in and out of the cell. They are integral membrane proteins that form pores in the cell membrane, allowing specific ions to pass through. Ion channels are crucial for various cellular processes, including maintaining the resting [[Membrane Potential|membrane potential]], generating action potentials, and regulating intracellular calcium levels.
 

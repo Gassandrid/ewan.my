@@ -46,7 +46,7 @@ updated: 2026-11-19T21:50:00-05:00
 
 - or each column: $P(L \mid H0) = 0.2$, $P(L \mid H1) = 0.5$, $P(L \mid H2) = 0.67$
 	- conditionals similar to the marginals means no association, independent; different means associated, not independent
-	[![Screenshot 2024-09-12 at 10.44.38 AM.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/7fb585cd0215734705a71bbc9704e565f323f24acb07f693d171f09df1d68b46/Screenshot%202024-09-12%20at%2010.44.38%20AM.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/7fb585cd0215734705a71bbc9704e565f323f24acb07f693d171f09df1d68b46/Screenshot%202024-09-12%20at%2010.44.38%20AM.png)
+	![Screenshot 2024-09-12 at 10.44.38 AM.png](Attachments/vault/7fb585cd02157347.webp)
 	- one cell is enough to show it: $P(L \cap H0) = 0.10$ but $P(L)\,P(H0) = 0.4 \cdot 0.5 = 0.20$, so not independent
 - tree diagrams: 10 balls in an urn, 3 orange, 5 red, 2 blue, draw two without replacement; each branch is conditional on the one before it
 

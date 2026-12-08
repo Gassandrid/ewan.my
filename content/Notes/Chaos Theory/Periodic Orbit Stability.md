@@ -193,7 +193,7 @@ We talked about this on day 1, but we didnt discuss the bifurcation diagram in d
 
 Have a look at the interactive code block in the [[Logistic Map]] note, it should look something like:
 
-[![LogMapBirfucations.png](https://lab.ewan.my/api/lab/v1/loupe/v1/o/a9aad93cc738cdf8549025a8c1c3e804a98865e8f863267dcb7bdda05135ac18/LogMapBirfucations.png?size=s1024)](https://lab.ewan.my/api/lab/v1/loupe/v1/o/a9aad93cc738cdf8549025a8c1c3e804a98865e8f863267dcb7bdda05135ac18/LogMapBirfucations.png)
+![LogMapBirfucations.png](Attachments/vault/a9aad93cc738cdf8.webp)
 
 Why does this happen? It relates to the stability of fixed points and periodic orbits as we vary the parameter $r$.
 

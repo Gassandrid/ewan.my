@@ -3,16 +3,18 @@ source: https://www.lesswrong.com/
 image: https://www.google.com/s2/favicons?domain=https://www.lesswrong.com/&sz=256
 class: website
 tags:
-  - philosophy/rationalism
   - transhumanism/self-configuration
+  - philosophy/rationality
 related:
 date: 2025-12-06
-updated: 2026-08-26T15:29:43-07:00
+updated: 2026-11-20T23:06:24-05:00
 ---
 
-Less Wrong is a community dedicated to the New Age philosophy of rationality and transhumanism.
+Less Wrong is a community dedicated to the New Age philosophy of rationality and transhumanism. never EVER call it rationalism though.
 
 > LessWrong is an online forum and community dedicated to improving human reasoning and decision-making. We seek to hold true beliefs and to be effective at accomplishing our goals. Each day, we aim to be less wrong about the world than the day before.
+
+- [we have to upgrade](https://www.lesswrong.com/posts/vEtdjWuFrRwffWBiP/we-have-to-upgrade?commentId=7PBCydEDR8zptmLQY) was my first intro to the forum
 
 ---
 
