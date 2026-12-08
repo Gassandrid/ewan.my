@@ -20,13 +20,13 @@ For a two dimensional example mapping onto a line, you can think of PCA as findi
 
 ![PrinceCompANal.png](Attachments/vault/b58970ecad6d4cdf.webp)
 
-In the context of **linear algebra**, the **Principle Component** can be thought of as the eigenvector corresponding to the largest eigenvalue of the data's [[covariance]] matrix. This eigenvector points in the direction of maximum variance in the data.
+In the context of **linear algebra**, the **Principle Component** can be thought of as the eigenvector corresponding to the largest eigenvalue of the data's [[Covariance]] matrix. This eigenvector points in the direction of maximum variance in the data.
 
 ---
 
 ## Computation
 
-The first step in computing **Principle Component Analysis** is to find the _[[covariance]] matrix_.
+The first step in computing **Principle Component Analysis** is to find the _[[Covariance]] matrix_.
 
 This can be calculated by first centering your data, this means calculating the mean of every variable and then substracting that mean from each datapoint
 

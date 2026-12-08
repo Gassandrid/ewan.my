@@ -1,7 +1,7 @@
 # description: a favorite of the vermont complex systems institute! good for comparing two ranked lists
 # tags:
 #   - cs/complex-systems
-#   - generated/claude
+#   - marimo
 # class:
 #   - note
 # source: https://doi.org/10.1140/epjds/s13688-023-00400-x
