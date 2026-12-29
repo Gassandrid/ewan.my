@@ -24,6 +24,11 @@ export const FullWidthFrame: PageFrame = {
     return (
       <>
         <div class="center full-width">
+          <div class="sticky-header-bar">
+            {beforeBody.slice(0, 2).map((BodyComponent) => (
+              <BodyComponent {...componentData} />
+            ))}
+          </div>
           <div class="page-header">
             <Header {...componentData}>
               {header.map((HeaderComponent) => (
@@ -31,7 +36,7 @@ export const FullWidthFrame: PageFrame = {
               ))}
             </Header>
             <div class="popover-hint">
-              {beforeBody.map((BodyComponent) => (
+              {beforeBody.slice(2).map((BodyComponent) => (
                 <BodyComponent {...componentData} />
               ))}
             </div>

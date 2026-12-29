@@ -24,7 +24,10 @@ const isSamePage = (url: URL): boolean => {
   return sameOrigin && samePath
 }
 
-const getOpts = ({ target }: Event): { url: URL; scroll?: boolean } | undefined => {
+const getOpts = (event: Event): { url: URL; scroll?: boolean } | undefined => {
+  // The innermost target: a notebook cell's link sits in a shadow root, and
+  // `event.target` would name its host instead.
+  const target = event.composedPath()[0]
   if (!isElement(target)) return
   const a = target.closest("a")
   if (!a) return
@@ -91,8 +94,8 @@ async function _navigate(url: URL, isBack: boolean = false) {
     detail: { url: url.href, isBack },
     cancelable: true,
   })
-  // Runtime integrations can choose a document navigation before custom
-  // elements from two different pages are reconciled into the same DOM.
+  // Runtime integrations can remove custom elements here, before the two pages
+  // are reconciled into the same DOM, or choose a document navigation.
   document.dispatchEvent(event)
   if (event.defaultPrevented) return
 
@@ -169,7 +172,7 @@ function createRouter() {
   if (typeof window !== "undefined") {
     window.addEventListener("click", async (event) => {
       // A component that already handled the click (the contents rail's
-      // smooth scroll, a notebook boundary) owns it; so do modified clicks.
+      // smooth scroll) owns it; so do modified clicks.
       if (event.defaultPrevented || event.button !== 0) return
       const { url } = getOpts(event) ?? {}
       // dont hijack behaviour, just let browser act normally

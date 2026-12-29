@@ -4,8 +4,6 @@ import sys
 from pathlib import Path
 sys.dont_write_bytecode = True
 
-from dependencies import browser_dependencies, bootstrap_code, warm_plan
-
 try:
     import marimo
     from marimo import MarimoIslandGenerator
@@ -16,19 +14,23 @@ except ImportError as error:
 
 def main() -> None:
     payload = json.load(sys.stdin)
-    requirements = browser_dependencies(Path(sys.argv[1]).read_text())
     source = MarimoIslandGenerator.from_file(sys.argv[1], display_code=False)
     generator = MarimoIslandGenerator()
     generator._config = source._config
     generator._source_filename = source._source_filename
-    # Install once, then express an explicit graph dependency from every cell.
+    # Set up once, then express an explicit graph dependency from every cell.
     # Original Python strings/f-strings stay untouched. Pyodide runs the
     # compiled cells through the native mo.md/Html API.
     extension = Path(__file__).with_name("obsidian.py").read_text()
     context = json.dumps(payload.get("markdownContext", {}))
     generator.add_code(
-        bootstrap_code(requirements)
-        + f"import json as _obsidian_json\n"
+        # marimo registers a package's formatter as a cell imports it. The page's
+        # worker imports packages before the session exists, so do it here.
+        "import sys as _formatter_sys\n"
+        "from marimo._output.formatters.formatters import THIRD_PARTY_FACTORIES as _formatters\n"
+        "for _package in _formatter_sys.modules.keys() & _formatters.keys():\n"
+        "    _formatters[_package].register()\n"
+        "import json as _obsidian_json\n"
         f"_obsidian_namespace = {{}}\n"
         f"exec({extension!r}, _obsidian_namespace)\n"
         f"_obsidian_namespace['install'](_obsidian_json.loads({context!r}))\n"
@@ -64,7 +66,6 @@ def main() -> None:
                 "body": body,
                 "executed": executed,
                 "marimoVersion": marimo.__version__,
-                "browserDependencies": requirements,
                 "islandCount": body.count("<marimo-island"),
                 "reactiveIslandCount": body.count('data-reactive="true"'),
             }
@@ -72,19 +73,7 @@ def main() -> None:
     )
 
 
-def warm() -> None:
-    # A page with no output whose one cell makes the browser download what all
-    # notebooks need: Pyodide, marimo, micropip UI pins and lockfile packages
-    # (imports inside `if False` are found by loadPackagesFromImports, not run).
-    plan = warm_plan([Path(p).read_text() for p in sys.argv[2:]])
-    imports = "".join(f"    import {m}\n" for m in plan["modules"])
-    generator = MarimoIslandGenerator()
-    generator.add_code(bootstrap_code(plan["requirements"]) + "if False:\n" + (imports or "    pass\n"),
-                       display_code=False)
-    print(json.dumps({"body": generator.render_body(max_width="none", margin="0"), **plan}))
-
-
 try:
-    warm() if sys.argv[1] == "--warm" else main()
+    main()
 except Exception as error:
     print(json.dumps({"error": f"render failed: {error}"}))

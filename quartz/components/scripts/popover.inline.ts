@@ -152,18 +152,18 @@ function clearActivePopover() {
   allPopoverElements.forEach((popoverElement) => popoverElement.classList.remove("active-popover"))
 }
 
-function setupPopovers() {
-  const links = [...document.querySelectorAll("a.internal")] as HTMLAnchorElement[]
-  for (const link of links) {
+// Bound as the pointer first reaches a link: a notebook renders its links late,
+// and some of them inside shadow roots.
+const bound = new WeakSet<HTMLAnchorElement>()
+document.addEventListener(
+  "pointerover",
+  (event) => {
+    const link = (event.composedPath()[0] as Element).closest?.<HTMLAnchorElement>("a.internal")
+    if (!link || bound.has(link)) return
+    bound.add(link)
     link.addEventListener("mouseenter", mouseEnterHandler)
     link.addEventListener("mouseleave", clearActivePopover)
-    window.addCleanup(() => {
-      link.removeEventListener("mouseenter", mouseEnterHandler)
-      link.removeEventListener("mouseleave", clearActivePopover)
-    })
-  }
-}
-
-document.addEventListener("nav", setupPopovers)
-document.addEventListener("render", setupPopovers)
+  },
+  { passive: true },
+)
 document.addEventListener("prenav", clearActivePopover)

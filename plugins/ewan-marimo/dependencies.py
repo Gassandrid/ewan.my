@@ -1,15 +1,15 @@
-"""Dependency bootstrap for the pinned islands runtime, which ignores PEP 723."""
+"""What a notebook needs in the browser: the pinned islands runtime ignores PEP 723."""
 import ast
 import json
 import re
 import sys
 import tomllib
-from collections import Counter
+from pathlib import Path
 
 # Pure-Python UI packages absent from Pyodide's bundled package index. Keep this
 # narrow: scientific packages already handled by loadPackagesFromImports stay
 # under Pyodide's version constraints. A notebook can override this fallback.
-BROWSER_PACKAGE_DEFAULTS = {"wigglystuff": "wigglystuff==0.5.36", "plotly": "plotly==5.24.1"}
+BROWSER_PACKAGE_DEFAULTS = {"wigglystuff": "wigglystuff==0.5.36", "plotly": "plotly==6.9.0"}
 
 
 # Import names whose PyPI distribution differs, for build-time execution.
@@ -18,14 +18,18 @@ DISTRIBUTIONS = {"sklearn": "scikit-learn", "skimage": "scikit-image", "PIL": "p
 BROWSER_MODULES = {"js", "pyodide", "micropip", "marimo"}
 
 
-def imported_modules(source):
+def dotted_imports(source):
     imports = set()
     for node in ast.walk(ast.parse(source)):
         if isinstance(node, ast.Import):
-            imports.update(alias.name.split(".")[0] for alias in node.names)
+            imports.update(alias.name for alias in node.names)
         elif isinstance(node, ast.ImportFrom) and node.module and not node.level:
-            imports.add(node.module.split(".")[0])
+            imports.add(node.module)
     return imports
+
+
+def imported_modules(source):
+    return {name.split(".")[0] for name in dotted_imports(source)}
 
 
 def declared_dependencies(source):
@@ -53,6 +57,13 @@ def browser_dependencies(source):
             for module, requirement in BROWSER_PACKAGE_DEFAULTS.items() if module in imports]
 
 
+def browser_plan(source):
+    """What the page's worker installs and imports before the notebook runs."""
+    packages = third_party_modules(source)
+    return {"pins": browser_dependencies(source),
+            "modules": sorted(name for name in dotted_imports(source) if name.split(".")[0] in packages)}
+
+
 def build_requirements(source, marimo_version):
     """Packages that execute a notebook at build time the way the browser will:
     the runtime's marimo, the exact UI pins micropip installs, and every other
@@ -68,16 +79,6 @@ def build_requirements(source, marimo_version):
     return requirements
 
 
-def warm_plan(sources):
-    """One browser session that downloads what every notebook will need."""
-    pins = Counter(r for source in sources for r in browser_dependencies(source))
-    chosen = {}
-    for requirement, _ in pins.most_common():
-        chosen.setdefault(requirement_name(requirement), requirement)
-    modules = sorted({m for source in sources for m in third_party_modules(source)})
-    return {"requirements": list(chosen.values()), "modules": modules}
-
-
 def requirement_name(requirement):
     match = re.match(r"[A-Za-z0-9][A-Za-z0-9._-]*", requirement)
     if match is None:
@@ -85,32 +86,11 @@ def requirement_name(requirement):
     return re.sub(r"[-_.]+", "-", match[0]).lower()
 
 
-def bootstrap_code(requirements):
-    if not requirements:
-        return ""
-    # Pyodide preloads lockfile versions of imported packages (e.g. anywidget
-    # 0.10) before any cell runs; a newer pinned widget may require more.
-    # micropip refuses to replace it in place, so drop the preloaded one and retry.
-    return (
-        "import sys as _browser_sys\n"
-        "if _browser_sys.platform == 'emscripten':\n"
-        "    import re as _browser_re\n"
-        "    import micropip as _browser_pip\n"
-        "    for _browser_attempt in range(4):\n"
-        "        try:\n"
-        f"            await _browser_pip.install({requirements!r})\n"
-        "            break\n"
-        "        except ValueError as _browser_error:\n"
-        "            _browser_conflict = _browser_re.search(r'but (\\S+)==\\S+ is already installed', str(_browser_error))\n"
-        "            if _browser_conflict is None or _browser_attempt == 3:\n"
-        "                raise\n"
-        "            _browser_pip.uninstall(_browser_conflict[1])\n"
-    )
-
-
 if __name__ == "__main__":
     # python dependencies.py build NOTEBOOK MARIMO_VERSION
+    # python dependencies.py browser NOTEBOOK...
     command, *args = sys.argv[1:]
     if command == "build":
-        with open(args[0]) as file:
-            print(json.dumps(build_requirements(file.read(), args[1])))
+        print(json.dumps(build_requirements(Path(args[0]).read_text(), args[1])))
+    elif command == "browser":
+        print(json.dumps([browser_plan(Path(path).read_text()) for path in args]))

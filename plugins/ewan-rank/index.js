@@ -58,7 +58,7 @@ const CSS = `
 .rank-page tr[hidden]{display:none}
 .rank-page .rk-foot{font:italic 14px/1.5 var(--fell);color:var(--muted);margin-top:1.2rem}
 @media (max-width:800px){.rank-page thead th{position:static}}
-@media (max-width:700px){.rank-page th:nth-child(n+6),.rank-page td:nth-child(n+6){display:none}.rank-page td,.rank-page thead th{padding-left:.3rem;padding-right:.3rem}}
+@media (max-width:700px){.rank-page th:nth-child(n+6),.rank-page td:nth-child(n+6){display:none}.rank-page td,.rank-page thead th{padding-left:.3rem;padding-right:.3rem}.rank-page thead th{white-space:normal;vertical-align:bottom}.rank-page td:nth-child(2) a{overflow-wrap:anywhere}}
 @media (prefers-reduced-motion:reduce){.rank-page .rk-bin{transition:none}}
 `
 

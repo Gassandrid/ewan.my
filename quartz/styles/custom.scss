@@ -540,15 +540,6 @@ footer {
     }
   }
 
-  .article-title-group {
-    padding: 0 0.75rem;
-
-    .article-title h1 {
-      font-size: 1.75rem;
-      line-height: 1.3;
-    }
-  }
-
   .content-meta {
     padding: 0.3rem 0.75rem;
     font-size: 0.85rem;
@@ -556,12 +547,6 @@ footer {
 
   .tags {
     padding: 0.5rem 0.75rem;
-  }
-
-  // Ensure page header doesn't overflow
-  .page > #quartz-body .page-header {
-    overflow-x: clip;
-    max-width: 100vw;
   }
 
   // Make only the breadcrumbs/buttons bar sticky
@@ -670,6 +655,16 @@ footer {
   border-radius: 8px;
 }
 
+// Embeds carry their own pixel width, and neither headings nor KaTeX's error text break long words.
+article iframe {
+  box-sizing: border-box;
+  max-width: 100%;
+}
+
+article :is(h1, h2, h3, h4, h5, h6, .katex-error) {
+  overflow-wrap: anywhere;
+}
+
 // TikZ figures
 figure.tikz {
   margin: 2rem 0;
@@ -681,10 +676,11 @@ figure.tikz {
 
   @media all and (max-width: 600px) {
     margin: 0;
+  }
 
-    & > svg {
-      transform: scale(0.7);
-    }
+  & > svg {
+    max-width: 100%;
+    height: auto;
   }
 
   & > figcaption {
@@ -844,6 +840,7 @@ figure.tikz {
 
 // One measure: the reading column keeps a single width from tablet up and only
 // narrows on phones. On desktop the sidebars give way first (down to 240px).
+// The full-width and minimal frames have no sidebars and lay themselves out.
 :root {
   --measure: 720px;
 }
@@ -854,15 +851,15 @@ figure.tikz {
     max-width: none;
   }
 
-  .page > #quartz-body {
+  .page:where([data-frame="default"]) > #quartz-body {
     grid-template-columns: minmax(0, 320px) var(--measure) minmax(0, 320px);
     justify-content: center;
   }
 }
 
 @media ($tablet) {
-  .page > #quartz-body .center,
-  .page > #quartz-body footer {
+  .page:where([data-frame="default"]) > #quartz-body .center,
+  .page:where([data-frame="default"]) > #quartz-body footer {
     width: 100%;
     max-width: var(--measure);
     min-width: 0;

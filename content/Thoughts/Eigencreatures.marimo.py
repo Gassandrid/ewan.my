@@ -891,15 +891,6 @@ def mask_url(opacity):
     return "data:image/png;base64," + base64.b64encode(png_bytes(pixels)).decode("ascii")
 
 
-@app.function(hide_code=True)
-def figure(opacity, label):
-    return (
-        f'<div role="img" aria-label="{label}" style="aspect-ratio:1;background:currentColor;'
-        f'-webkit-mask:url({mask_url(opacity)}) center/100% 100% no-repeat;'
-        f'mask:url({mask_url(opacity)}) center/100% 100% no-repeat"></div>'
-    )
-
-
 @app.class_definition(hide_code=True)
 class Creature(anywidget.AnyWidget):
     """Paint a matrix, stretch the domain of t, and hover to trace features to entries.
@@ -963,66 +954,6 @@ class Creature(anywidget.AnyWidget):
             "u": b64(s["u"][: lam.shape[0]], np.float32),
             "draws": b64(s["draws"][: lam.shape[0]], np.uint8),
         }
-
-
-@app.cell(hide_code=True)
-def _():
-    mo.md(r"""
-    An eigencreature is the set of eigenvalues of a small matrix in which a few
-    entries wander. [[Simone Conradi]]'s fish send two entries $t_1, t_2$ around
-    the unit circle; Bohemian matrices draw entries from a finite set such as
-    $\{-1, 1\}$. Both are density plots of the same thing: every eigenvalue of
-    every sample, laid down as a translucent point. Two things shape them:
-    where the wandering entries may go, and which entries each part of the
-    creature listens to.
-    """)
-    return
-
-
-@app.cell(hide_code=True)
-def _():
-    _flattening = (1, 0.45, 0.15, 0)
-    _spec = PRESETS["Fish"]
-    _panels = []
-    for _b in _flattening:
-        _z = np.linalg.eigvals(sample({**_spec, "b": _b}, 16000)["A"]).reshape(-1)
-        _panels.append(figure(tone(_z, auto_view(_z), 360), f"Creature with the domain of t squashed to height {_b}"))
-    mo.vstack([
-        mo.md(rf"""
-        ## Flatten the circle and the fish opens
-
-        Below, the same $6\times6$ matrix is drawn with $t$ on an ellipse of
-        width 2, squashed from the unit circle down to the segment $[-1, 1]$.
-        On the circle every path through the parameters returns to its start,
-        so the strands close into a body. On the segment, $t$ turns back at the
-        ends, and the strands fold back as open wings. Conradi's black-and-white
-        series lives at this end, with $t$ on the interval $[-20, 20]$.
-        """),
-        mo.Html(
-            '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:1rem">'
-            + "".join(_panels)
-            + "</div>"
-        ),
-    ], gap=0.5)
-    return
-
-
-@app.cell(hide_code=True)
-def _():
-    mo.md(r"""
-    ## Every feature has an address
-
-    Paint the matrix: constants, $t_1$ and $t_2$, which walk the ellipse, and
-    $\pm1$ or $i^k$, which are drawn afresh for every sample as in a Bohemian
-    matrix. Drag the ellipse's handles to reshape where $t$ walks.
-
-    Hover the creature and the matrix lights the entries those eigenvalues
-    lean on more than the rest of the creature does, by
-    $\partial\lambda/\partial A_{ij} = \bar y_i x_j / y^{*}x$. The ellipse
-    marks where $t_1$ and $t_2$ were at the time. Hover an entry or the ellipse
-    to go the other way.
-    """)
-    return
 
 
 @app.cell(hide_code=True)

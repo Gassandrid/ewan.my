@@ -7,6 +7,7 @@ import {
 } from "../ewan-margin/components.js"
 import { neighbourhood } from "../ewan-rank/graph.js"
 import { similarNotes } from "../ewan-rank/similar.js"
+import { slugifyFilePath } from "@quartz-community/utils/path"
 
 // The note's front matter as one ruled strip under the title, sized by what each
 // cell holds: date, PageRank, tags, neighbourhood. Hover, focus or a tap opens a
@@ -265,6 +266,42 @@ function NearCell({ fileData, allFiles }) {
   )
 }
 
+// A notebook's cell: marimo's mark, and what Python is doing until it is ready.
+// The loader (ewan-marimo-resources/loader.js) writes the state.
+function MarimoCell({ fileData }) {
+  if (!fileData.isMarimo) return null
+  const source = fileData.relativePath.split("/").at(-1)
+  return h(
+    "div",
+    { class: "nm-cell nm-marimo", tabindex: 0, "aria-label": "marimo notebook" },
+    h("i", { class: "nm-mark", "aria-hidden": "true" }),
+    h("span", { class: "nm-state", role: "status" }),
+    h(
+      "div",
+      { class: "nm-drawer" },
+      h(
+        "dl",
+        { class: "nm-fields" },
+        h("dt", null, "Packages"),
+        h("dd", null, ["marimo", ...fileData.marimoPackages].join(", ")),
+        h("dt", null, "Source"),
+        h(
+          "dd",
+          null,
+          h(
+            "a",
+            {
+              href: resolveRelative(fileData.slug, slugifyFilePath(fileData.relativePath)),
+              download: source,
+            },
+            source,
+          ),
+        ),
+      ),
+    ),
+  )
+}
+
 const CSS = String.raw`
 .note-meta{position:relative;z-index:3;display:flex;flex-wrap:wrap;align-items:stretch;margin:.4rem 0 1.6rem!important;border-top:1px solid var(--dark);border-bottom:1px solid var(--dark);background:color-mix(in srgb,var(--sunk) 55%,transparent);font:11.5px/1.4 var(--mono);color:var(--muted)}
 .note-meta .nm-cell{position:static;display:flex;align-items:center;gap:7px;min-height:30px;padding:0 12px;margin:0;box-sizing:border-box;outline:none;transition:background-color .15s}
@@ -287,6 +324,10 @@ const CSS = String.raw`
 .note-meta .nm-tags a.internal{background:none!important;padding:0;border-radius:0;font:italic 15px/1.5 var(--fell);color:var(--darkgray);text-decoration:none;border-bottom:1px solid var(--hair)}
 .note-meta .nm-tags a.internal::before{content:none!important}
 .note-meta .nm-tags a.internal:hover,.note-meta .nm-tags a.internal:focus-visible{color:var(--dark);border-bottom-color:transparent;outline:none}
+.note-meta .nm-mark{width:14px;height:14px;background:var(--darkgray);-webkit-mask:var(--marimo-mark) center/contain no-repeat;mask:var(--marimo-mark) center/contain no-repeat}
+.note-meta .nm-state{font:italic 14.5px/1.3 var(--fell);white-space:nowrap}
+.note-meta .nm-state:empty{display:none}
+.note-meta .nm-marimo[data-state="error"] .nm-state{color:var(--rust)}
 .note-meta .nm-near{margin-left:auto}
 .note-meta .nm-tags+.nm-near{margin-left:0}
 .note-meta .nm-glyph{display:block;overflow:visible}
@@ -395,9 +436,13 @@ const RUNTIME = String.raw`
 
 export function NoteMeta() {
   function Component(props) {
-    const cells = [DateCell(props), RankCell(props), TagCell(props), NearCell(props)].filter(
-      Boolean,
-    )
+    const cells = [
+      DateCell(props),
+      RankCell(props),
+      MarimoCell(props),
+      TagCell(props),
+      NearCell(props),
+    ].filter(Boolean)
     if (cells.length === 0) return null
     return h("div", { class: [props.displayClass, "note-meta"].filter(Boolean).join(" ") }, cells)
   }

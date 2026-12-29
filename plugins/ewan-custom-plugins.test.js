@@ -7,7 +7,7 @@ import GaggiMatePage from "./ewan-gaggimate-page/index.js"
 import { patchGraphRuntime } from "./ewan-graph/components.js"
 import { LorenzBackground } from "./ewan-lorenz/components.js"
 import { compileObsidianLinks } from "./ewan-marimo/index.js"
-import MarimoResources, { linkNotebookPages } from "./ewan-marimo-resources/index.js"
+import MarimoResources, { linkNotebookPages, markStyles } from "./ewan-marimo-resources/index.js"
 import MorrisLecarPage from "./ewan-morris-lecar-page/index.js"
 import EwanMorrisLecar from "./ewan-morris-lecar/index.js"
 import EwanRunPython from "./ewan-run-python/index.js"
@@ -49,17 +49,18 @@ test("Marimo assets are pinned and conditional", () => {
   const s = MarimoResources().externalResources({
     allFiles: ["Thoughts/Eigenfish.marimo.py", "Thoughts/Regular.md"],
   }).js[0].script
-  assert.match(s, /\.marimo-notebook-page/)
-  assert.match(s, /\/thoughts\/eigenfish/)
-  assert.match(s, /modulepreload/)
-  assert.match(s, /pyodide\.asm\.wasm/)
-  assert.match(s, /__MARIMO_EXPORT_CONTEXT__/)
-  assert.match(s, /source: exportContextSource/)
-  assert.match(s, /delete window\.__MARIMO_EXPORT_CONTEXT__/)
-  assert.doesNotMatch(s, /untouched/)
-  assert.doesNotMatch(s, /setTimeout\(function\(\) \{[\s\S]*location\.reload[\s\S]*\}, 250\)/)
+  assert.doesNotThrow(() => new Function(s))
+  assert.match(s, /"thoughts\/eigenfish":\{"pins":\[\],"modules":\["numpy"\]\}/)
+  assert.doesNotMatch(s, /"thoughts\/regular"/)
   assert.match(s, /islands@0\.25\.2/)
-  assert.doesNotMatch(s, /fonts\.googleapis/)
+  assert.doesNotMatch(s, /location\.(reload|replace|assign)/, "notebooks open without a reload")
+})
+
+test("Links to notebooks carry marimo's mark, and other links do not", () => {
+  const css = markStyles(["thoughts/eigenfish"])
+  assert.match(css, /\[href\$="\/thoughts\/eigenfish"\]/)
+  assert.match(css, /\[href\*="\/thoughts\/eigenfish#"\]/)
+  assert.equal(markStyles([]), "")
 })
 
 test("Marimo markdown compiles Obsidian links with Quartz shortest-path semantics", () => {

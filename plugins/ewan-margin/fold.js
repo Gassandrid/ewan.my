@@ -118,6 +118,16 @@ export const FOLD_RUNTIME = `(() => {
       write(folded)
     }
   })
+  // The graph is drawn at a fixed size. Redraw it once a resized window gives it another.
+  let resizing
+  addEventListener("resize", () => {
+    clearTimeout(resizing)
+    resizing = setTimeout(() => {
+      const graph = document.querySelector(".graph > .graph-outer")
+      if (graph?.clientWidth && graph.clientWidth !== graph.querySelector("canvas")?.clientWidth)
+        document.dispatchEvent(new CustomEvent("render"))
+    }, 200)
+  })
   document.addEventListener("nav", sync)
   sync()
 })()`

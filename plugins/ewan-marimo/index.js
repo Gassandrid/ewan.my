@@ -24,7 +24,6 @@ const COMPILER_SOURCE = fs.readFileSync(fileURLToPath(import.meta.url), "utf8")
 const DISK_CACHE_DIR = path.join(process.cwd(), ".quartz-cache", "marimo")
 // Build-time execution matches Pyodide 314's interpreter.
 const EXECUTION_PYTHON = "3.14"
-const WARM_PAGE_PATH = "static/marimo-warm.html"
 const DEFERRED_OUTPUT_DIR = "static/marimo-outputs"
 const INLINE_OUTPUT_LIMIT = 48 * 1024
 const LINK_INDEX_PATH = "static/marimo-links.json"
@@ -37,7 +36,6 @@ let versionMismatchWarned = false
 const renderCache = new Map()
 // Written by generate(); the dispatcher always runs before other emitters.
 let latestLinkIndex = null
-let latestWarmPage = null
 let deferredOutputs = new Map()
 let uvAvailable
 
@@ -424,6 +422,16 @@ function renderCommand(notebookPath, execute, runtimeVersion) {
   ]
 }
 
+/** What the browser installs and imports for each notebook (dependencies.py). */
+export function browserPlans(notebookPaths) {
+  const result = spawnSync(resolvePython(), [COMPILER_FILES[2], "browser", ...notebookPaths], {
+    encoding: "utf8",
+  })
+  if (result.status === 0) return JSON.parse(result.stdout)
+  console.warn(`[marimo] package lists skipped: ${result.stderr || result.error?.message}`)
+  return notebookPaths.map(() => ({ pins: [], modules: [] }))
+}
+
 function readDiskCache(key) {
   try {
     return JSON.parse(fs.readFileSync(path.join(DISK_CACHE_DIR, `${key}.json`), "utf8"))
@@ -578,62 +586,10 @@ export function prerenderMath(body) {
 }
 
 function marimoHtml(rendered, runtimeVersion, slug, index, basePath, bibliography = "") {
-  const loading = `<div class="marimo-loading" aria-live="polite"><span class="marimo-loading-spinner" aria-hidden="true"></span><span class="marimo-loading-text">Starting interactive Python…</span></div>`
   const versionAttr = rendered.marimoVersion
     ? ` data-marimo-version="${escapeHtmlAttr(rendered.marimoVersion)}"`
     : ""
-  return `<div class="marimo-notebook-page" data-marimo-page="${escapeHtmlAttr(slug)}" data-marimo-state="loading" data-marimo-runtime="${escapeHtmlAttr(runtimeVersion)}"${versionAttr} data-marimo-islands="${rendered.islandCount}" data-marimo-reactive-islands="${rendered.reactiveIslandCount}" data-marimo-links="${escapeHtmlAttr(`${index.path}?v=${index.version}`)}">${loading}${deferLargeOutputs(rendered.body.replaceAll(LINK_INDEX_VERSION, index.version), basePath, deferredOutputs)}</div>${bibliography}`
-}
-
-// A standalone page the site loads in a hidden iframe from any page, so the
-// HTTP cache holds the islands runtime, Pyodide, marimo and every notebook's
-// packages before a reader opens one. It tells its parent when it is done.
-function renderWarmPage(notebookPaths) {
-  const result = spawnSync(resolvePython(), [RENDER_SCRIPT_PATH, "--warm", ...notebookPaths], {
-    encoding: "utf8",
-    timeout: 120_000,
-  })
-  const parsed = parseRenderJson(result.stdout ?? "")
-  if (!parsed?.body) {
-    console.warn(`[marimo] warm-up page skipped: ${parsed?.error ?? result.stderr ?? ""}`)
-    return null
-  }
-  const runtime = `https://cdn.jsdelivr.net/npm/@marimo-team/islands@${MARIMO_ISLANDS_VERSION}/dist/main.js`
-  return `<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="robots" content="noindex">
-<title>Warm-up</title>
-<script type="module" src="${runtime}" crossorigin="anonymous"></script>
-</head>
-<body>
-${parsed.body}
-<script>
-(function() {
-  var started = false;
-  function report(status) {
-    observer.disconnect();
-    parent.postMessage({ type: "ewan-marimo-warm", status: status }, location.origin);
-  }
-  var observer = new MutationObserver(function(records) {
-    records.forEach(function(record) {
-      if (record.oldValue === "queued" || record.oldValue === "running") started = true;
-    });
-    var cell = document.querySelector('marimo-island[data-reactive="true"]');
-    if (!cell) return;
-    if (cell.querySelector('[role="alert"]')) report("error");
-    else if (started && cell.dataset.status === "idle") report("done");
-  });
-  observer.observe(document.body, {
-    subtree: true, childList: true, attributes: true,
-    attributeFilter: ["data-status"], attributeOldValue: true,
-  });
-})();
-</script>
-</body>
-</html>
-`
+  return `<div class="marimo-notebook-page" data-marimo-page="${escapeHtmlAttr(slug)}" data-marimo-state="starting" data-marimo-runtime="${escapeHtmlAttr(runtimeVersion)}"${versionAttr} data-marimo-islands="${rendered.islandCount}" data-marimo-reactive-islands="${rendered.reactiveIslandCount}" data-marimo-links="${escapeHtmlAttr(`${index.path}?v=${index.version}`)}">${deferLargeOutputs(rendered.body.replaceAll(LINK_INDEX_VERSION, index.version), basePath, deferredOutputs)}</div>${bibliography}`
 }
 
 // Big figures and images would otherwise ride along with every page view,
@@ -687,10 +643,8 @@ export default function MarimoPageType(opts = {}) {
       fs.mkdirSync(DISK_CACHE_DIR, { recursive: true })
       fs.writeFileSync(linkIndexFile, latestLinkIndex.json)
       const notebooks = (ctx.allFiles ?? []).filter((fp) => fp.endsWith(".marimo.py"))
-      latestWarmPage = notebooks.length
-        ? renderWarmPage(notebooks.map((fp) => path.join(contentRoot, fp)))
-        : null
-      return notebooks.flatMap((fp) => {
+      const plans = browserPlans(notebooks.map((fp) => path.join(contentRoot, fp)))
+      return notebooks.flatMap((fp, i) => {
         const src = path.join(contentRoot, fp)
         const basename = path.basename(fp, ".marimo.py")
         const slug = slugifyFilePath(fp.replace(/\.marimo\.py$/, ".md"))
@@ -739,6 +693,7 @@ export default function MarimoPageType(opts = {}) {
                   ? undefined
                   : notebookToc(rendered.body, fileContent),
               isMarimo: true,
+              marimoPackages: [...new Set(plans[i].modules.map((name) => name.split(".")[0]))],
               marimoHtml: marimoHtml(
                 rendered,
                 runtimeVersion,
@@ -760,10 +715,6 @@ export default function MarimoPageType(opts = {}) {
       await fs.promises.mkdir(path.dirname(fp), { recursive: true })
       await fs.promises.writeFile(fp, latestLinkIndex.json)
       const written = [fp]
-      if (latestWarmPage) {
-        written.push(path.join(ctx.argv.output, WARM_PAGE_PATH))
-        await fs.promises.writeFile(written.at(-1), latestWarmPage)
-      }
       const outputDir = path.join(ctx.argv.output, DEFERRED_OUTPUT_DIR)
       await fs.promises.mkdir(outputDir, { recursive: true })
       for (const [name, html] of deferredOutputs) {

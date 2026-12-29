@@ -128,7 +128,8 @@ assert.match(eigenfish, /data-reactive="true"/)
 assert.match(eigenfish, /<marimo-matrix\b/)
 assert.match(eigenfish, /data-marimo-links="\/static\/marimo-links\.json\?v=[0-9a-f]{12}"/)
 assert.ok(JSON.parse(read("static/marimo-links.json")).files.length > 0)
-assert.match(read("static/marimo-warm.html"), /ewan-marimo-warm/)
+assert.match(eigenfish, /class="nm-cell nm-marimo"/)
+assert.ok(exists("thoughts/eigenfish.marimo.py"), "the title strip links the notebook's source")
 
 let marimoPagesProbed = 0
 for (const [file, title, islands] of [

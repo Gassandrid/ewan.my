@@ -24,6 +24,7 @@
   color: var(--marimo-quartz-text);
   container-type: inline-size;
   min-width: 0;
+  overflow-wrap: break-word;
 
   // The islands runtime and its widget shadow roots inherit these variables.
   // Mapping them to Quartz prevents the runtime's default light palette from
@@ -116,8 +117,16 @@
       font-family: var(--headerFont);
     }
 
-    a {
+    // As adopted-spec.scss sets a note's links.
+    a[href] {
       color: var(--marimo-quartz-accent);
+      font-weight: inherit;
+      text-decoration: underline 1px color-mix(in srgb, currentColor 32%, transparent);
+      text-underline-offset: 0.2em;
+
+      &:is(:hover, :focus-visible) {
+        text-decoration-color: var(--ochre);
+      }
     }
 
     code {
@@ -136,54 +145,6 @@
   // directly so the override sticks regardless of which widget uses it.
   .marimo .bg-background {
     background-color: transparent !important;
-  }
-
-  // Keep startup feedback in the article flow until every reactive cell is idle.
-  .marimo-loading {
-    display: flex;
-    align-items: center;
-    gap: 0.6rem;
-    width: fit-content;
-    padding: 0.5rem 0;
-    margin: 0 0 1rem;
-    border-bottom: 1px solid var(--marimo-quartz-border);
-    color: var(--marimo-quartz-text);
-    font: 400 0.875rem/1.5 var(--bodyFont);
-  }
-
-  .marimo-loading-spinner {
-    width: 14px;
-    height: 14px;
-    border: 2px solid var(--lightgray);
-    border-top-color: var(--secondary);
-    border-radius: 50%;
-    animation: marimo-spinner-rotate 0.9s linear infinite;
-    flex-shrink: 0;
-  }
-
-  &[data-marimo-state="ready"] .marimo-loading {
-    display: none;
-  }
-
-  &[data-marimo-state="slow"] .marimo-loading {
-    border-color: color-mix(in srgb, var(--ochre) 48%, var(--lightgray));
-    color: var(--darkgray);
-  }
-
-  &[data-marimo-state="error"] .marimo-loading {
-    border-color: color-mix(in srgb, var(--rust) 58%, var(--lightgray));
-    color: var(--rust);
-  }
-
-  &[data-marimo-state="error"] .marimo-loading-spinner {
-    animation: none;
-    border-color: currentColor;
-  }
-
-  // The native matrix control is the visual center of Eigenfish. Keep both
-  // editors generous on desktop and let their shadow-DOM content size itself.
-  marimo-matrix {
-    min-width: min(100%, 22rem);
   }
 
   .eigenfish-figure {
@@ -401,22 +362,42 @@
   }
 }
 
+// Two of marimo's 56px-celled matrices side by side do not fit the column.
+:host(marimo-matrix) [aria-valuenow] {
+  min-width: 2.75rem;
+}
+
+// marimo stripes tables in fixed pale greens, sets their headings near black and
+// right-aligns every cell. Set them as a note's tables.
+.marimo .markdown table {
+  tbody tr {
+    background: none !important;
+  }
+
+  tr {
+    border-bottom: 1px solid var(--marimo-quartz-border);
+
+    &:last-child {
+      border-bottom: none;
+    }
+
+    :is(th, td) {
+      padding: 0.2rem 0.7rem;
+      text-align: start;
+    }
+
+    th {
+      padding-block: 0.4rem;
+      border-bottom: 2px solid var(--marimo-quartz-muted);
+      color: var(--marimo-quartz-heading);
+    }
+  }
+}
+
 // Build-time KaTeX stands in until the islands runtime defines <marimo-tex>.
 .marimo-tex-static + marimo-tex:not(:defined),
 .marimo-tex-static:has(+ marimo-tex:defined) {
   display: none;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .marimo-loading-spinner {
-    animation: none !important;
-  }
-}
-
-@keyframes marimo-spinner-rotate {
-  to {
-    transform: rotate(360deg);
-  }
 }
 
 // Wigglystuff's explicit light/dark classes normally override host colors.

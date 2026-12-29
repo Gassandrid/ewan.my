@@ -165,6 +165,7 @@ article hr::after,
 }
 .callout:not([data-callout~="caption"]):not([data-callout="infobox"]) > .callout-title {
   display: inline-flex;
+  max-width: 100%;
   align-items: center;
   gap: 6px;
   padding: 0 !important;
@@ -196,11 +197,10 @@ article hr::after,
   > .callout-title-inner
   > p
   * {
-  font: 16px/1 var(--fell-sc) !important;
+  font: 16px/1.1 var(--fell-sc) !important;
   letter-spacing: 0.08em;
   color: var(--c) !important;
   background: none !important;
-  white-space: nowrap;
 }
 .callout > .callout-title > .fold-callout-icon {
   background-color: var(--c) !important;
