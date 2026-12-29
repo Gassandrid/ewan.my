@@ -109,11 +109,11 @@
       "commit": "local",
       "installedAt": "2026-07-28T00:47:15.718Z"
     },
-    "ewan-eigencells": {
-      "source": "./plugins/ewan-eigencells",
-      "resolved": "/Users/gassandrid/Lab/projects/ewan.my/plugins/ewan-eigencells",
+    "ewan-eigenbranch": {
+      "source": "./plugins/ewan-eigenbranch",
+      "resolved": "/Users/gassandrid/Lab/projects/ewan.my/plugins/ewan-eigenbranch",
       "commit": "local",
-      "installedAt": "2026-10-23T22:51:27.527Z"
+      "installedAt": "2026-12-29T09:40:00.000Z"
     },
     "ewan-explorer": {
       "source": "./plugins/ewan-explorer",

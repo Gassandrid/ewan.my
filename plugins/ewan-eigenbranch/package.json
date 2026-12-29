@@ -1,20 +1,19 @@
 {
-  "name": "@ewan/quartz-eigencells",
+  "name": "@ewan/quartz-eigenbranch",
   "version": "1.0.0",
   "type": "module",
   "main": "./index.js",
   "exports": {
     ".": "./index.js",
-    "./components": "./components.js",
-    "./eigencells": "./eigencells.js"
+    "./components": "./components.js"
   },
   "peerDependencies": {
     "preact": "^10.28.2"
   },
   "quartz": {
-    "name": "ewan-eigencells",
-    "displayName": "Eigencells Banner",
-    "description": "Grow a new culture of Eigenfish cells in the homepage banner on every visit.",
+    "name": "ewan-eigenbranch",
+    "displayName": "Eigenbranch Banner",
+    "description": "Grow a branch of Eigenfish leaves in the homepage banner on every visit.",
     "version": "1.0.0",
     "quartzVersion": ">=5.0.0",
     "category": [
@@ -23,8 +22,8 @@
     ],
     "defaultOrder": 50,
     "components": {
-      "EigencellsBanner": {
-        "displayName": "Eigencells Banner",
+      "EigenbranchBanner": {
+        "displayName": "Eigenbranch Banner",
         "defaultPosition": "afterBody",
         "defaultPriority": 90
       }
