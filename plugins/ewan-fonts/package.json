@@ -12,7 +12,7 @@
   "quartz": {
     "name": "ewan-fonts",
     "displayName": "Ewan Fonts",
-    "description": "Load the IM Fell heading faces and warm the body face's download.",
+    "description": "Preload the heading and body faces, and hand Spant to the social cards.",
     "version": "1.0.0",
     "quartzVersion": ">=5.0.0",
     "category": "transformer",

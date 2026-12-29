@@ -1,12 +1,14 @@
+import fs from "node:fs"
 import { h } from "preact"
 
-export const HEADING_STYLESHEET =
-  "https://fonts.googleapis.com/css2?family=IM+Fell+DW+Pica:ital@0;1&family=IM+Fell+DW+Pica+SC&display=swap"
-
-// The body face every page sets its prose in (custom.scss declares it).
+// The faces every page sets its headings and prose in (custom.scss declares them).
+export const HEADING_FONT = "/static/spant/Spant-Variable.woff2"
 export const BODY_FONT = "/static/ewanfont/book.woff2"
 
 export default function EwanFonts() {
+  // The social cards ask Google for the heading face unless it is in their cache, and Google has no Spant.
+  fs.mkdirSync("quartz/.quartz-cache/fonts", { recursive: true })
+  fs.copyFileSync("quartz/static/spant/Spant-Regular.otf", "quartz/.quartz-cache/fonts/Spant-400")
   return {
     name: "EwanFonts",
     markdownPlugins() {
@@ -14,20 +16,10 @@ export default function EwanFonts() {
     },
     externalResources() {
       return {
-        css: [{ content: HEADING_STYLESHEET }],
-        // Fell's files are only discovered once Google's stylesheet has
-        // loaded, and the body face once the site's has: open the font host's
-        // connection and fetch the body face alongside the HTML instead.
-        additionalHead: [
-          h("link", { rel: "preconnect", href: "https://fonts.gstatic.com", crossorigin: "" }),
-          h("link", {
-            rel: "preload",
-            href: BODY_FONT,
-            as: "font",
-            type: "font/woff2",
-            crossorigin: "",
-          }),
-        ],
+        // Both are only discovered once the site's stylesheet has loaded: fetch them alongside the HTML.
+        additionalHead: [HEADING_FONT, BODY_FONT].map((href) =>
+          h("link", { rel: "preload", href, as: "font", type: "font/woff2", crossorigin: "" }),
+        ),
       }
     },
   }

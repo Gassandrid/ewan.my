@@ -380,7 +380,7 @@ class Slide(anywidget.AnyWidget):
     .slide .cursor { stroke: currentColor; stroke-opacity: .45; stroke-dasharray: 3 4; }
     .slide .lab {
       fill: currentColor; fill-opacity: .75; font-size: 15px;
-      font-family: "IM Fell DW Pica", "Iowan Old Style", Georgia, serif; font-style: italic;
+      font-family: "Spant", "Iowan Old Style", Georgia, serif; font-style: italic;
     }
     """
     )

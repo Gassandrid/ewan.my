@@ -29,6 +29,31 @@ article > .markdown-rendered {
   }
 }
 
+// Spant, the heading face. Spant SC has small capitals in place of the lowercase.
+@font-face {
+  font-family: "Spant";
+  src: url("/static/spant/Spant-Variable.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Spant";
+  src: url("/static/spant/Spant-VariableItalic.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Spant SC";
+  src: url("/static/spant/SpantSC-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
 // ewanfont
 @font-face {
   font-family: "ewanfont";
