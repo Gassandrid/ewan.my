@@ -67,4 +67,4 @@ HMMs stem from a simple premise:
 HMMs are particularly useful when we seek to predict a sequence of unobservable states given our series of observable events. 
 
 - particularly useful applications for speech related stuff, been doing a lot of with with [[HealthTRAC]] work and whatnot. 
-	- [[Viterbi decoder]] and [[Forward Backward Algorithm]] are of particular application here
+	- [[Viterbi Algorithm]] and [[Forward Backward Algorithm]] are of particular application here

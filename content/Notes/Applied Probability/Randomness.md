@@ -16,7 +16,7 @@ aliases:
 date: 2025-01-13
 updated: 2026-11-19T21:50:00-05:00
 ---
-- **randomness**: the outcome of a single trial can't be predicted in advance, but the pattern over many trials can ( [[Probability]] )
+ **randomness**: the outcome of a single trial can't be predicted in advance, but the pattern over many trials can ( [[Probability]] )
 - the vocabulary of an experiment
 	- **outcome**: one result
 	- **[[Sample Space|sample space]]** $S$: the set of all possible outcomes; rolling a die gives $S = \{1, 2, 3, 4, 5, 6\}$

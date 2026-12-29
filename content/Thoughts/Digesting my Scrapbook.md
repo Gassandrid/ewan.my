@@ -9,7 +9,7 @@ author:
 description:
 aliases:
 date: 2026-07-30T11:47:44-07:00
-updated: 2026-09-03T13:03:51-04:00
+updated: 2026-12-22T22:52:36-08:00
 ---
 - I have talked a lot on various youtube interviews about how I use my obsidian vault to mannage the [[Consuming and Choosing Content Effectively|content I consume]]
 	- I have several base view for mediums of content: [[Youtube.base]], [[Papers.base]], [[Books.base]], however most of the notes of various youtube videos or papers have no content besides the content that the clipper creates - they kind of just serve as a tracker for if I have watched that youtube video and where I wrote about it.
@@ -44,3 +44,6 @@ This gives video digestion a few possible endings:
 - I prune the video after finding it to never be touched or used. Pruning
 
 Therefore folder location should follow what the note *is*, not whether I happened to write in it. A few relational comments do not require promotion. Digestion is complete once the useful material has a home and I have made an explicit decision about the source; `done` can represent that without implying that every video note must become an atomic note.
+
+- [[12-22-2026]] not a huge addition to that, but going forward all youtube clippings should be videos that are annotated. doesnt even have to mean that it becomes a concept note or anything, but clipping only makes sense if i have something to say about htat video. on that note as well, there is little point in cliping the transcript and desription of a video, the origional reason of having easy context for an llm is obsolete now given they can just use yt-dlp to fetch it.
+	- regarding **scheduling [[Consuming and Choosing Content Effectively|content consumption]]**, it may just be best to have 'todo' videos that are just to be watched, be links in [[Homepage]]. if scheduling is related to a concept, better to put that note itself in [[Consumption Queue.base]] and then just have youtube video url's in that notes source property. for items that are being digested like papers and books and whatnot, those are more warranted in having bases and consumption management queues for them because those notes are activity "to be annotated". this applies ofr the kind of youtube video that is also actaully going to get annotated rather than just reviewed.

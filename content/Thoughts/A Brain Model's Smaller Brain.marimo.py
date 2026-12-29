@@ -18,7 +18,7 @@
 
 import marimo
 
-__generated_with = "0.25.2"
+__generated_with = "0.26.0"
 app = marimo.App(width="medium", app_title="A Brain Model's Smaller Brain")
 
 with app.setup(hide_code=True):
@@ -258,7 +258,6 @@ def _():
     svg.concepts .lab.keep { opacity: 1; }
     @media (prefers-reduced-motion: reduce) { svg.pt .m, svg.concepts .lab { transition: none; } }
     </style>""")
-    return
 
 
 @app.cell(hide_code=True)
@@ -268,7 +267,6 @@ def _():
 
     Here I tried to quantify this from both ends, showing TRIBE unseen photographs with human labels form a 7 T scanner ([NSD](https://naturalscenesdataset.org)), and look inside it with [[Linear Probe|linear probes]] and a [[Sparse Autoencoder|sparse autoencoder]]. I went in unsure of the fit of these tools for the job ( they just happen to be the ones that I know ), but regardless an interesting test of probing neural response models!
     """)
-    return
 
 
 @app.cell(hide_code=True)
@@ -293,7 +291,6 @@ def _():
     else:
         _intro = mo.md("## It predicts a stranger nearly as well as other strangers do")
     _intro
-    return
 
 
 @app.function(hide_code=True)
@@ -342,7 +339,6 @@ def ladder_svg(dv):
 @app.cell(hide_code=True)
 def _():
     ladder_svg(D["divergence"]) if "divergence" in D else None
-    return
 
 
 @app.cell(hide_code=True)
@@ -352,7 +348,6 @@ def _():
 
     Hover for values, and try switching between tribe and refit readouts! The V-JEPA2 readout here as that is the video encoder model used by TRIBE.
     """)
-    return
 
 
 @app.class_definition(hide_code=True)
@@ -422,7 +417,6 @@ def _():
                                "groups": [[["natural", "photographs"], ["synthetic", "synthetic"]], routes]})
 
     _divergence_view() if "divergence" in D else None
-    return
 
 
 @app.cell(hide_code=True)
@@ -440,7 +434,6 @@ def _():
     else:
         _out = None
     _out
-    return
 
 
 @app.function(hide_code=True)
@@ -502,7 +495,6 @@ def pathway_svg(sp):
 @app.cell(hide_code=True)
 def _():
     spectra_svg(D["spectra"]) if "spectra" in D else None
-    return
 
 
 @app.cell(hide_code=True)
@@ -519,7 +511,6 @@ def _():
     else:
         _out = None
     _out
-    return
 
 
 @app.cell(hide_code=True)
@@ -535,7 +526,6 @@ def _():
     changing objective to take softmax of target region against the others, we are now trying to find a state on the same sphere where every region tested comes first. doesn
     Asking for the region *against* a soft maximum of all the others, the objective the rebuilt toolkit now makes the default, finds a state on the same sphere where every region tested comes first. Whether any image reaches that state is a separate question. These maps are natural standard deviations, against the 1,000 shared NSD photographs.
     """)
-    return
 
 
 @app.class_definition(hide_code=True)
@@ -581,7 +571,6 @@ def _():
         return Optima(data={"mesh": MESH, "rois": list(g["named"]), "maps": maps, "notes": notes, "lo": -hi, "hi": hi})
 
     _optima()
-    return
 
 
 @app.cell(hide_code=True)
@@ -602,7 +591,6 @@ def _():
     else:
         _out = None
     _out
-    return
 
 
 @app.function(hide_code=True)
@@ -634,7 +622,6 @@ def ascent_html(a):
 @app.cell(hide_code=True)
 def _():
     ascent_html(D["ascent"]) if "ascent" in D else None
-    return
 
 
 @app.cell(hide_code=True)
@@ -650,7 +637,6 @@ def _():
                                "groups": [[[k, labels[k]] for k in maps]]})
 
     _ascent_maps() if "ascent" in D else None
-    return
 
 
 @app.cell(hide_code=True)
@@ -674,7 +660,6 @@ def _():
     else:
         _out = None
     _out
-    return
 
 
 @app.function(hide_code=True)
@@ -720,7 +705,6 @@ def concepts_svg(c):
 @app.cell(hide_code=True)
 def _():
     concepts_svg(D["concepts"]) if "concepts" in D else None
-    return
 
 
 @app.function(hide_code=True)
@@ -746,7 +730,6 @@ def pixels_svg(c):
 @app.cell(hide_code=True)
 def _():
     pixels_svg(D["concepts"]) if "concepts" in D else None
-    return
 
 
 @app.cell(hide_code=True)
@@ -764,7 +747,6 @@ def _():
     else:
         _out = None
     _out
-    return
 
 
 @app.class_definition(hide_code=True)
@@ -841,7 +823,6 @@ def _():
         return Features(data={"mesh": MESH, "features": feats, "thumbs": D["thumbs"]})
 
     _features() if "sae" in D else None
-    return
 
 
 @app.cell(hide_code=True)
@@ -857,7 +838,6 @@ def _():
 
     The test that would settle it is the one [@princeParametricNeuralControl2026] ran in macaques and [@hendersonDiffusionbasedStimulusOptimization2026] ran in people: synthesize under the raw readout, the selective objective and a high-agreement feature, score each under independent image encoders, then scan them. If only the feature's and the selective images move the target in new people, the dimensions the raw objective climbs were the model's own.
     """)
-    return
 
 
 if __name__ == "__main__":

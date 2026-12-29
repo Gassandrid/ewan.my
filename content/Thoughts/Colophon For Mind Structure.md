@@ -350,7 +350,7 @@ By far my biggest obsidian "moat" in my life. A detailed explanation can be seen
 
 As the current setup stands, I have a lot of information source templates ( [[youtube template]], [[Book Template]], [[zotero_paper_template]] ), and VIEWs for these kinds of notes ( [[Books.base]], [[Youtube.base]], [[Papers.base]] ).
 
-Each knowledge source is unique, but one thing they all share is the frontmatter property `status`. This usually follows the form *open/in-progress/done* from my tasknotes days, but now is treated much more generally and tied to the notes `class` property. For example, the [[Medication Template]] uses the `status` property for *interested/taking/stopping*, for [[Substance Protocol]] stack tracking.
+Each knowledge source is unique, but one thing they all share is the frontmatter property `status`. This usually follows the form *open/in-progress/done* from my tasknotes days, but now is treated much more generally and tied to the notes `class` property. For example, the [[Medication Template]] uses the `status` property for *interested/taking/stopping*, for [[Protocol#Substances|Substance Protocol]] stack tracking.
 
 There is a lot of other little things here, please read the full note [[Consuming and Choosing Content Effectively]]!
 

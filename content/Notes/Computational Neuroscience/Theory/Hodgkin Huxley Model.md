@@ -6,6 +6,7 @@ class:
 tags:
   - comp-neuro/models
   - math/calculus/differential/ode
+  - math/dynamical-systems
 source:
   - "[[The Core Equation Of Neuroscience]]"
   - "[[Elegant Geometry of Neural Computations]]"

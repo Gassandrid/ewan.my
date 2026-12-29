@@ -1,6 +1,6 @@
 ---
 date: 2026-07-06T22:43:00-07:00
-updated: 2026-10-23T15:10:58-04:00
+updated: 2026-12-22T19:30:00-08:00
 class:
   - note
 tags:
@@ -27,6 +27,10 @@ We can enrich optimization not just by scalar outcome, but by moves played. Use 
 - might also be a good application of **autoresearch**, specifically with things hard to differentiate like tDCS. An agent autoresearching tDCS for chess may be able to leverage benchmarks from game performance via stockfish and general [[ActivityWatch]] focus data.
 - We *could* do [[BrainAccess HALO]]? I dont know if it will leverage much as our EEG is quite weak but also cannot even be worn during the game if we are doing [[tDCS and the Steerable Manifold|tDCS]]. Of course we could always do tDCS/eeg outside of the main game loop(instead focusing on the learning phase), however that is to be decided in the future.
 - [[09-07-2026]] 12:28 something that could also be done is to curate [[Consuming and Choosing Content Effectively|content consumption]] by specific errors i make in positional chess. Lichess might be a better platform for this, especially with their unlimited puzzles and puzzle matching algorithm.
+
+## Positions as probes
+
+- [[12-22-2026]] the site that serves positions doesn't have to serve the ones I need practice on. can also pick positions where two explanations of my mistakes disagree ( eg. didn't see the piece vs saw it and moved on impulse ) and see which one I do. same idea as [[Typing for Self Configuration Efficacy]]
 
 ## Position drills instead of Anki
 

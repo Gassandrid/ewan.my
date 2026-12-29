@@ -33,4 +33,4 @@ Transcriptions will use the callout as show above.
 
 ## [[03-13-2026]] Update - [[HealthTRAC]]
 
-neat thing is I now get to do a lot of work with [[On Transcribing Audio Recordings|Transcription]]/[[Diarization]] for my [[Undergraduate Research]]. This will be playing around a lot more with the [[Mathematics]] side of transcription. Looking at a lot of algorithms, and even lead me into better understand [[Hidden Markov Models|Hidden Markov Model]] implementations through [[Viterbi decoder]]s and the [[Forward Backward Algorithm]].
+neat thing is I now get to do a lot of work with [[On Transcribing Audio Recordings|Transcription]]/[[Diarization]] for my [[Undergraduate Research]]. This will be playing around a lot more with the [[Mathematics]] side of transcription. Looking at a lot of algorithms, and even lead me into better understand [[Hidden Markov Models|Hidden Markov Model]] implementations through [[Viterbi Algorithm]]s and the [[Forward Backward Algorithm]].

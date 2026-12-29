@@ -1,12 +1,13 @@
 ---
 date: 2026-11-19T22:10:50-05:00
-updated: 2026-11-25T13:34:40-06:00
+updated: 2026-12-11T21:21:08-05:00
 class:
   - note
 tags:
   - philosophy/rationality
 source:
 related:
+  - "[[Mind Morphology]]"
 author:
   - "[[Daniel Dennett]]"
 description:

@@ -9,10 +9,10 @@ tags:
 related:
   - "[[My Eternal Golden Braid]]"
   - "[[Self Configuration]]"
-  - "[[Substance Protocol]]"
+  - "[[Protocol]]"
   - "[[Neuropharmacology]]"
   - "[[On Capturing Personal Data]]"
-  - "[[Health Protocol]]"
+  - "[[Protocol]]"
   - "[[Gödel, Escher, Bach]]"
   - "[[On Whole Genome Sequencing]]"
 author:

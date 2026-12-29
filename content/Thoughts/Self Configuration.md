@@ -1,6 +1,6 @@
 ---
 date: 2026-04-08T19:22:40-04:00
-updated: 2026-11-20T13:16:00-05:00
+updated: 2026-12-22T19:30:00-08:00
 class:
   - note
 tags:
@@ -28,6 +28,16 @@ We have talked about similar ideas in the past but I think this is where our cho
 The idea of [[Brain Computer Interfaces|brain computer interfaces]] also lie here
 
 Ironically this also feels very in line with [[Gödel, Escher, Bach|GEB]]’s ideas about “self configuration functions” as a model of consciousness
+
+## [[12-22-2026]] Probes for whether it works
+
+what I can control and systematize, each one a source of data and a way to perturb:
+
+- [[Self Configuration For Chess|chess]]
+- [[Anki Telemetry for Self Configuration Efficacy|anki]]
+- [[Typing for Self Configuration Efficacy|typing]], the only one with probes running so far
+
+---
 
 This is deeply tied to [[My Eternal Golden Braid]], as it is antoher great way to codify the intersection of all my interests.
 

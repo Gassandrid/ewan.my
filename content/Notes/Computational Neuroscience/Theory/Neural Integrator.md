@@ -1,6 +1,6 @@
 ---
 date: 2026-02-09T10:28:23-05:00
-updated: 2026-09-11T10:38:00-04:00
+updated: 2026-12-18T20:31:04-08:00
 class:
   - note
 tags:
@@ -32,3 +32,5 @@ Neural intergrators are actually [[Attractor Network#Line, Ring, and Plane Attra
 - feeds continuously into a [[Private/Inbox/Cognitive Map|Cognitive Map]], helping humans/animals navigate space, calculate shortcuts, and update their positions without needing visual landmarks ( quite reminiscient of stuff with [[Grid Cells]], [[Place Cells]], and even the [[Kalman Filter]] under the odd context of its applications everywhere, see [[Coffee, Kalman Filters, and Predictive Coding]] )
 
 [[NeuroMechFly v2 simulating embodied sensorimotor control in adult Drosophila]] [@wang-chenNeuroMechFlyV2Simulating2024] constructs biologically inspired controllers that use ascending feedback to perform [[Neural Integrator|Path Integration]] and head stabilization.
+
+- Cool paper to read: [A Group-Theoretic Perspective on Neural Path Integration](https://arxiv.org/abs/2612.09372)
