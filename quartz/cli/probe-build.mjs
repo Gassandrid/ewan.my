@@ -12,6 +12,7 @@ function standardShell(html, title) {
 }
 const index = read("index.html")
 assert.match(index, /id="neural-canvas"/)
+assert.doesNotMatch(index, /<undefined/, "every layout slot is a component or absent")
 assert.match(index, /data-ewan-telemetry-anchor/)
 assert.match(index, /class="florilegium-banner"/)
 assert.match(index, /<img src="\.\/attachments\/florilegium-banner\.svg"[^>]+alt="Sailing boats/)

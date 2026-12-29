@@ -17,10 +17,13 @@
 
 import marimo
 
-__generated_with = "0.25.2"
-app = marimo.App(width="medium", app_title="Every Encoder Loves Its Own Images")
+__generated_with = "0.26.0"
+app = marimo.App(
+    width="medium",
+    app_title="Every Encoder Loves Its Own Images",
+)
 
-with app.setup(hide_code=True):
+with app.setup:
     import base64
     import html
     import json
@@ -52,7 +55,7 @@ with app.setup(hide_code=True):
     SHARED = dict(order=ORDER, label=LABEL, color=COLOR)
 
 
-@app.function(hide_code=True)
+@app.function
 def svg(width, height, body, cls=""):
     return mo.Html(
         f'<svg class="bc {cls}" viewBox="0 0 {width} {height}" width="100%" style="max-width:{width}px;'
@@ -60,14 +63,14 @@ def svg(width, height, body, cls=""):
     )
 
 
-@app.function(hide_code=True)
+@app.function
 def text(x, y, s, anchor="start", fill=INK, size=12, mono=False, extra=""):
     family = f' font-family="{MONO}"' if mono else ""
     return (f'<text x="{x:.1f}" y="{y:.1f}" text-anchor="{anchor}" fill="{fill}" font-size="{size}"'
             f' dominant-baseline="middle"{family} {extra}>{html.escape(str(s))}</text>')
 
 
-@app.function(hide_code=True)
+@app.function
 def dot_rows(rows, lo, hi, ticks, fmt, marks, legend=None, note=None, caption=""):
     """One row per model. `marks` maps a value key to (fill, stroke) for each dot drawn on the row;
     `legend` names those keys beside the first row's dots, `note` (header, fn) adds a right-hand column."""
@@ -101,7 +104,7 @@ def dot_rows(rows, lo, hi, ticks, fmt, marks, legend=None, note=None, caption=""
     return svg(left + track + right, height, "".join(parts), "rows")
 
 
-@app.cell(hide_code=True)
+@app.cell
 def _():
     mo.Html("""<style>
     svg.bc .m { transition: opacity 120ms; }
@@ -112,7 +115,6 @@ def _():
     svg.bc .m:hover .sub { opacity: 1; }
     @media (prefers-reduced-motion: reduce) { svg.bc .m, svg.bc .m .sub { transition: none; } }
     </style>""")
-    return
 
 
 @app.cell(hide_code=True)
@@ -125,7 +127,6 @@ def _():
 
     Thus I fit encoders for 7 vision models on the Natural Scenes Dataset (four people, eight visual regions), each generating images, then asking all their opinions on their peers. Purely models judging models here until final section comparison against brain recordings.
     """)
-    return
 
 
 @app.cell(hide_code=True)
@@ -135,19 +136,17 @@ def _():
 
     For photos not seen during fitting, 6/7 predict the face, body, place and word regions about equally well. Seventh is a randomly initialized base case.
     """)
-    return
 
 
-@app.cell(hide_code=True)
+@app.cell
 def _():
     dot_rows(
         sorted(((m, {"r": MODELS[m]["natural_r"]}) for m in ORDER), key=lambda r: -r[1]["r"]),
         0.3, 0.65, [0.3, 0.4, 0.5, 0.6], lambda v: f"r = {v:.2f}" if v == 0.3 else f"{v:.2f}", {"r": (None, None)},
     )
-    return
 
 
-@app.cell(hide_code=True)
+@app.cell
 def _():
     _mat = D["e1"]["matrix"]
     _own = sum(_mat[m][m] for m in TRAINED) / len(TRAINED)
@@ -161,10 +160,9 @@ def _():
 
     Every image column starts from the same noise, only the steering model changes as you go down. Hover an image to see how each model scores it.
     """)
-    return
 
 
-@app.class_definition(hide_code=True)
+@app.class_definition
 class Judges(anywidget.AnyWidget):
     _esm = r"""
     const REGIONS = ["faces", "bodies", "places", "words"];
@@ -309,13 +307,12 @@ class Judges(anywidget.AnyWidget):
     data = traitlets.Dict().tag(sync=True)
 
 
-@app.cell(hide_code=True)
+@app.cell
 def _():
     Judges(data=dict(**SHARED, **D["e1"]))
-    return
 
 
-@app.cell(hide_code=True)
+@app.cell
 def _():
     _best = max(ORDER, key=lambda m: MODELS[m]["pixel_slope"])
     _typical = sorted(MODELS[m]["diffusion_slope"] for m in TRAINED)[len(TRAINED) // 2]
@@ -335,10 +332,9 @@ def _():
 
     Click a model's row to steer with it, and hover a point on a map to see that image.
     """)
-    return
 
 
-@app.class_definition(hide_code=True)
+@app.class_definition
 class Dial(anywidget.AnyWidget):
     _esm = r"""
     const el_ = (tag, cls, parent) => { const e = document.createElement(tag); if (cls) e.className = cls; if (parent) parent.appendChild(e); return e; };
@@ -641,14 +637,13 @@ class Dial(anywidget.AnyWidget):
     data = traitlets.Dict().tag(sync=True)
 
 
-@app.cell(hide_code=True)
+@app.cell
 def _():
     Dial(data=dict(**SHARED, models=MODELS, seeds=sorted({p["seed"] for p in D["photos"]}), names=["bear", "sandwich"],
                    photos=D["photos"], sweeps=D["sweeps"], space=D["sweep_space"]))
-    return
 
 
-@app.cell(hide_code=True)
+@app.cell
 def _():
     _robust = MODELS["resnet50_robust"]
     _rest = sorted(MODELS[m]["low_sf_pp"] for m in TRAINED if m != "resnet50_robust")
@@ -660,10 +655,9 @@ def _():
 
     Drag across the spectrum to split one set of face images, all from the same noise, into what's coarser and finer than the line.
     """)
-    return
 
 
-@app.class_definition(hide_code=True)
+@app.class_definition
 class Fingerprint(anywidget.AnyWidget):
     _esm = r"""
     const el_ = (tag, cls, parent) => { const e = document.createElement(tag); if (cls) e.className = cls; if (parent) parent.appendChild(e); return e; };
@@ -857,7 +851,7 @@ class Fingerprint(anywidget.AnyWidget):
     data = traitlets.Dict().tag(sync=True)
 
 
-@app.function(hide_code=True)
+@app.function
 def fingerprint_rows():
     return dot_rows(
         sorted(((m, {"v": MODELS[m]["low_sf_pp"]}) for m in ORDER), key=lambda r: -r[1]["v"]),
@@ -867,13 +861,12 @@ def fingerprint_rows():
     )
 
 
-@app.cell(hide_code=True)
+@app.cell
 def _():
     mo.vstack([Fingerprint(data=dict(**SHARED, **D["spectra"])), fingerprint_rows()], gap=2)
-    return
 
 
-@app.function(hide_code=True)
+@app.function
 def subject_ranks(key):
     """Each person's ranking of the seven models on one measure: {model: {person: (rank, value)}}."""
     people = MODELS[ORDER[0]]["by_subject"][key]
@@ -884,7 +877,7 @@ def subject_ranks(key):
     return out
 
 
-@app.function(hide_code=True)
+@app.function
 def bump_chart():
     cols = [("natural photos", "natural_r", "{:.2f}"),
             ("steering, judged by models", None, "{:.2f}"),
@@ -915,7 +908,7 @@ def bump_chart():
     return svg(W, H, "".join(parts))
 
 
-@app.cell(hide_code=True)
+@app.cell
 def _():
     _steer = subject_ranks("slope")["resnet50_robust"]
     _measured = {s: sorted(TRAINED, key=lambda m: -MODELS[m]["by_subject"]["measured_r"][s]).index("resnet50_robust")
@@ -932,13 +925,11 @@ def _():
 
     Ranked all three ways, the robust model goes from best at steering ( for {_judges} people whose models did the judging ) to worst of the trained models on real responses to the unusual images, {_where}. Its edge seems to be something the models share with each other, not with the brain. Hover a model to see each person's ranking.
     """)
-    return
 
 
-@app.cell(hide_code=True)
+@app.cell
 def _():
     bump_chart()
-    return
 
 
 if __name__ == "__main__":
